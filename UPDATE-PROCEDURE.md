@@ -42,7 +42,7 @@ Academy/hardware/accessories check only *proposes*.
    headline → (file, alt text, credit line) in `ART` in `build.py`. The credit line
    ("Photo: <photographer>, <license>, via Wikimedia Commons", linked to the source file
    page) renders under every image. Record every image — source URL, license, attribution —
-   in `IMAGE-CREDITS.md` in this folder. Hero and section banners follow the same rule.
+   in `IMAGE-CREDITS.md` in this folder. Section pool photos follow the same rule; the masthead is the branding exception below.
 5. Re-run `python3 build.py`, then `python3 verify.py` and `node test_brain.js`.
    All must pass: exactly 1 distinct normalized nav, all staged files parse,
    stage == canonical, manifest MD5s verify.
@@ -53,8 +53,8 @@ Academy/hardware/accessories check only *proposes*.
 7. Archive: entries are never deleted to make room; older entries simply sit lower.
    If a section grows unwieldy (roughly 25+ entries), propose an archive split to Anthony
    before restructuring. After each daily update, refresh
-   `~/workspace/your_files/cu-news-archive.zip` (latest.html, news-art/, README.md,
-   SOURCES.md, IMAGE-CREDITS.md) and send it to Anthony with the report — he uploads it to
+   `~/workspace/your_files/cu-news-archive.zip` (latest.html, archive.json, news-art/,
+   README.md, SOURCES.md, IMAGE-CREDITS.md) and send it to Anthony with the report — he uploads it to
    his Atomic Drive (3 GB) himself ("I will handle the uploads," Dec 13, 2026); do not
    attempt to access Atomic Drive.
 
@@ -69,9 +69,10 @@ and pick the best one or two; link back to latest.html.
 - Black text backgrounds (`section.tool>h1/h2/p` and `.panel` solid `#000`), no bright links
   (muted slate `#A9BCCB`, dim volt underline; chips/buttons toned via `cu-toned-links`,
   preserved in `build.py` — regenerating must never regress it).
-- Graphics: hero + Computers/Academics banners + one REAL licensed photograph per entry
+- Graphics: permanent generated newsroom masthead (branding only) + daily-rotating
+  Computers/Academics section photos + one REAL licensed photograph per entry
   (`news-art/`, Wikimedia Commons CC0/CC BY/CC BY-SA/public domain, credited on-page and in
-  `IMAGE-CREDITS.md`; never generated art, never unlicensed outlet photos, never hotlinked);
+  `IMAGE-CREDITS.md`; never generated news imagery, never unlicensed outlet photos, never hotlinked);
   "Sources we watch" panel lists the roster.
 - Standard shell/nav (incl. I.T.), chip style, nav-top, copy/paste fix, Ask Sparky brain.
 - Nav wraps gracefully at ≤1150px (`cu-news-nav-wrap` style) rather than crowding or
@@ -107,3 +108,62 @@ on news page too help with research."
   confirmed/reported/forecast, never invents news. News-page drawer chips:
   "What happened with TSMC?", "Search the CU News archive", "Help me research a
   news topic", "What is confirmed vs forecast on CU News?".
+
+## Compact cards + coverage overhaul (Anthony, Dec 14, 2026)
+
+Anthony: "Computers needs to cover what we have in academy examples gaming software
+all topics yeah academia is slow so don't stay local go global even if it needs to
+translated to save space we can do picture headline the credits and read more button
+with direct link to story site"
+
+- **Compact card format:** each entry displays ONLY real photo + headline + credit
+  line (under the photo) + small date/section/status line + source name + a
+  **Read more** button linking DIRECTLY to the story site (exact source URL,
+  `target="_blank"`). The 2–3 sentence summary is no longer displayed on the page;
+  it is still written for every entry and kept in `archive.json` + `data-search`
+  so page search and Ask Sparky research keep working. Never skip writing it.
+- **Computers coverage = Academy topics:** hardware, software, gaming, SI,
+  robotics & drones, data entry/office tech, education technology, health
+  computing, foundations/theory, cybersecurity, programming, networking. Gaming
+  and software are explicitly in — a day with only chips is a narrow day.
+- **Academics goes global:** worldwide education news (UNESCO, OECD, World Bank,
+  THE, University World News, PIE News, national ministries). Alabama stays
+  included, not exclusive. Non-English sources welcome: headline translated to
+  English, original language + outlet country noted in the source line,
+  Read more direct to the original story. See SOURCES.md global roster.
+- Search panel stays at the bottom under Sources we watch. Black backgrounds,
+  muted links, Read more button toned volt like site chips.
+- **Two scrolling windows (Anthony, Dec 14, 2026):** Computers left, Academics
+  right, each column its own vertically scrolling window
+  (`height:min(78vh,860px)`, sticky section header inside the scroll area,
+  muted scrollbar). At ≤900px the columns stack (Computers first), each window
+  `height:min(70vh,640px)`. Regeneration via build.py preserves this; search
+  filtering works across both windows (hidden cards collapse).
+- **Wide layout (Anthony, Dec 14, 2026):** the page fills the laptop screen —
+  `section.tool` max-width `min(1600px,98vw)` so the two windows flex wide;
+  text panels (lead, standards, sources, search) capped at 1200px (lead
+  1100px) for readable lines. Cards scale up: photo flex `min(340px,42%)`,
+  headline `clamp(20px,1.5vw,24px)`. Mobile ≤900px unchanged stacking.
+
+## Newsroom masthead + daily section photos (Anthony, Dec 14, 2026)
+
+Anthony: "The main photos underneath computers and academics need to change daily
+and for the main picture on the top of the page that always stays we need it like
+the courses page a live newsroom cu on the wall windows showing the city give me
+a feeling of dang this is a legitimate site for breaking news"
+
+- **Permanent masthead:** `news-art/newsroom-hero.jpg` (1600×686) at the top of
+  latest.html, always stays — generated CU branding art (live newsroom at night,
+  CU / COMPUTERS UNLIMITED wall sign, city windows, monitor desks, navy/black +
+  volt). It is the ONLY generated image on the page and illustrates no story;
+  Editorial standards says so. Never rotate or replace it without Anthony's word.
+- **Daily section photos:** the main photo under the Computers header and under
+  the Academics header rotates daily from `SECTION_POOLS` in build.py
+  (Computers 12, Academics 8 real licensed photographs, credits in
+  IMAGE-CREDITS.md). Pick is deterministic: day-of-year (America/Chicago)
+  modulo pool size, computed at regeneration — the 7 AM daily job changes both
+  automatically just by re-running build.py. Banners render 4:1
+  (`aspect-ratio:4/1;object-fit:cover`) so any pool photo fits the window.
+- To grow a pool: add a real licensed photo to news-art/ (1200×300 crop),
+  append (file, alt, credit) to the pool in build.py, document it in
+  IMAGE-CREDITS.md, upload the new image with latest.html.

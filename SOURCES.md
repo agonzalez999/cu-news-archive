@@ -67,3 +67,54 @@ Abridged roster is published on latest.html ("Sources we watch").
 3. Science: Nature/Science Advances headlines, EurekAlert for computer-adjacent research.
 4. Cross-check any number that matters in a second source; if only one outlet has it,
    label Reported. Forecasts stay Forecast. Deals: signed vs closed. Fabs: groundbreaking vs production.
+
+## Expansion — Dec 14, 2026 (Anthony: cover Academy topics; Academics goes global)
+
+Anthony: "Computers needs to cover what we have in academy examples gaming software
+all topics yeah academia is slow so don't stay local go global even if it needs to
+translated". Computers coverage now maps to the Academy tracks: Hardware, Software,
+Foundations & Theory, Health Computing, SI at Work, Robotics & Drones, Data Entry &
+Office Careers, Education Technology — plus gaming, cybersecurity, programming,
+networking. Academics is worldwide; Alabama included, never the limit. Non-English
+sources are welcome: headline translated to English, original language + outlet
+country noted in the source line, Read more goes direct to the original story.
+
+### Computers — added outlets by topic
+
+| Topic | Sources | Notes |
+|---|---|---|
+| Gaming | PC Gamer, Eurogamer, IGN, Polygon, Rock Paper Shotgun, GamesIndustry.biz; Nintendo/Sony/Xbox newsrooms, Steam News | GamesIndustry.biz for business; reviews are opinion, news is news |
+| Software / programming | BleepingComputer, ZDNET, InfoWorld, SD Times, GitHub Blog, Microsoft/Google/Apple newsrooms | Release notes primary; Bleeping for Windows/security fixes |
+| Cybersecurity | Krebs on Security, BleepingComputer, CISA advisories, The Register | CISA primary for exploited vulnerabilities |
+| Networking | Network World, The Register | |
+| Robotics & drones | The Robot Report, DroneDJ, IEEE Spectrum | |
+| Health computing | Healthcare IT News, HIMSS | |
+| Education technology | EdSurge, Campus Technology | Bridges Computers/Academics |
+| Data entry / office tech | ZDNET, InfoWorld, Microsoft 365 blog | Office/productivity releases |
+| SI at work | MIT Technology Review, The Verge, Ars, vendor newsrooms | Verify claims at the paper/product |
+
+### Academics — global roster
+
+| Source | Coverage | Language |
+|---|---|---|
+| UNESCO Education | Global policy, literacy, digital learning | English (multilingual) |
+| OECD Education | International comparisons, skills data | English |
+| World Bank Education | Developing-world education, funding | English |
+| Times Higher Education | Global universities, rankings | English |
+| University World News | Global higher-ed reporting | English |
+| The PIE News | International education industry | English |
+| Study International | Student mobility, global campuses | English |
+| UK Department for Education / Office for Students | UK policy | English |
+| European Commission — Education | EU programmes, Erasmus | English |
+| Australian Department of Education | Australia policy | English |
+| India PIB / UGC | India higher education | English |
+| Japan MEXT, China Ministry of Education | National policy | English editions |
+| Le Monde Campus | France | French — translate |
+| El País Educación | Spain / Latin America | Spanish — translate |
+| Die Zeit Campus / Süddeutsche Bildung | Germany | German — translate |
+| Folha Educação | Brazil | Portuguese — translate |
+| Asahi Shimbun education, Yonhap | Japan / Korea | Japanese/Korean — translate |
+
+Translation rule: translate the headline faithfully (no embellishment), note
+"(translated from French)" + outlet country in the source line, keep the summary
+in archive.json noting it is translated, Read more links direct to the original.
