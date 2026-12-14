@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CU News — Latest in Computers &amp; Academics | Computers Unlimited</title>
+<meta name="description" content="CU News: the latest in computers and academics in general — chips, Synthetic Intelligence, education, and workforce credentials — dated, sourced, and honest about what is confirmed versus reported.">
+<meta property="og:title" content="CU News — Latest in Computers &amp; Academics | Computers Unlimited">
+<meta property="og:description" content="CU News: the latest in computers and academics in general — chips, Synthetic Intelligence, education, and workforce credentials — dated, sourced, and honest about what is confirmed versus reported.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://computersunlimited.neocities.org/latest.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0E11; --panel:#14181D; --panel2:#1A1F24;
+  --volt:#C6FF00; --volt-hi:#D9FF4D; --volt-dim:rgba(198,255,0,.35);
+  --cyan:#00E5FF; --amber:#FFB000;
+  --text:#E6EDF3; --muted:#8B949E; --line:#262B31;
+  --ok:#4ADE80; --bad:#F87171;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Space Grotesk","Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.6}
+a{color:var(--volt)}
+.wrap{max-width:1400px;margin:0 auto;padding:0 20px}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,14,17,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--volt)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-weight:800;letter-spacing:1px;font-size:17px;flex:none}
+.brand a{color:var(--text);text-decoration:none}
+.brand span{color:var(--volt)}
+nav ul{display:flex;gap:20px;list-style:none;align-items:center;flex-wrap:wrap}
+nav ul a{color:var(--text);text-decoration:none;font-size:14.5px}
+nav ul a:hover{color:var(--volt)}
+nav ul a.active,nav ul a[aria-current="page"]{color:var(--volt)}
+
+.cta-btn{background:var(--volt);color:#111!important;font-weight:700;padding:8px 18px;border-radius:8px;text-decoration:none;font-size:14.5px}
+.cta-btn:hover{background:var(--volt-hi)}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 12px;font-size:18px;cursor:pointer;font-family:inherit}
+@media(max-width:900px){nav ul{gap:14px}}
+@media(max-width:720px){
+  .nav-toggle{display:block}
+  nav .wrap{flex-wrap:wrap;height:auto;min-height:60px;padding-top:8px;padding-bottom:8px}
+  nav ul{display:none;flex-direction:column;align-items:flex-start;gap:0;width:100%;padding:8px 0}
+  nav ul.open{display:flex}
+  nav ul li{width:100%}
+  nav ul a{display:block;padding:10px 4px}
+  nav ul .cta-btn{margin:8px 0}
+}
+/* header */
+header{text-align:center;padding:52px 20px 30px;background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(198,255,0,.10),transparent)}
+header h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin-bottom:12px}
+header h1 span{color:var(--volt)}
+header p{color:var(--muted);font-size:17px;max-width:640px;margin:0 auto}
+.hero-img{width:100%;max-width:780px;border-radius:14px;border:1px solid var(--volt-dim);box-shadow:0 0 44px rgba(198,255,0,.16);margin:28px auto 0;display:block}
+.btn-gold{background:var(--volt);color:#111;font-weight:700;padding:11px 28px;border-radius:8px;text-decoration:none;font-size:15px;border:none;cursor:pointer;display:inline-block}
+.btn-gold:hover{background:var(--volt-hi)}
+.btn-ghost{border:1px solid #3A4148;color:var(--text);padding:11px 24px;border-radius:8px;text-decoration:none;font-size:15px;display:inline-block}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--volt);color:#111;border-color:var(--volt);box-shadow:0 0 24px rgba(198,255,0,.55);transform:translateY(-2px)}
+/* posts */
+section{padding:44px 0 64px}
+.posts{display:grid;gap:26px;max-width:780px;margin:0 auto}
+.post{background:var(--panel);border:1px solid #262B31;border-radius:14px;overflow:hidden}
+.post img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.post .body{padding:26px 28px}
+.post .kicker{font-size:12.5px;color:var(--volt);font-weight:700;letter-spacing:1.5px;margin-bottom:6px}
+.post h2{font-size:22px;line-height:1.3;margin-bottom:10px;color:var(--volt-hi)}
+.post p{font-size:15px;color:#cfcfd4;margin-bottom:12px}
+.post p b{color:var(--text)}
+.post ul{list-style:none;margin:0 0 12px}
+.post ul li{padding:6px 0;border-bottom:1px solid #262B31;font-size:14.5px;color:#d6d6da}
+.post ul li:last-child{border:none}
+.post ul li b{color:var(--volt-hi)}
+.cta-card{background:var(--panel);border:1px solid var(--volt-dim);border-radius:14px;padding:30px;text-align:center;max-width:780px;margin:26px auto 0}
+.cta-card h2{font-size:22px;margin-bottom:10px}
+.cta-card h2 span{color:var(--volt)}
+.cta-card p{color:var(--muted);font-size:15px;max-width:600px;margin:0 auto 20px}
+.note{font-size:12.5px;color:#8B949E;text-align:center;max-width:640px;margin:36px auto 0}
+/* footer */
+footer{border-top:1px solid #262B31;padding:34px 0;text-align:center;color:var(--muted);font-size:13.5px}
+footer b{color:var(--volt)}
+
+/* foundry: visible focus + reduced motion */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--volt);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* accessories dropdown */
+nav ul li.has-drop{position:relative}
+nav ul .drop{display:none;position:absolute;top:100%;left:-12px;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 0;flex-direction:column;flex-wrap:nowrap;gap:0;align-items:stretch;box-shadow:0 14px 34px rgba(0,0,0,.5);z-index:60}
+nav ul li.has-drop:hover .drop,nav ul li.has-drop:focus-within .drop{display:flex}
+nav ul .drop li{width:100%}
+nav ul .drop a{display:block;padding:8px 16px;white-space:nowrap}
+nav ul .drop .drop-all{display:none}
+@media(max-width:720px){
+  nav ul .drop{display:none;position:static;border:none;box-shadow:none;background:none;padding:0 0 4px 18px;min-width:0}
+  nav ul li.has-drop:hover .drop,nav ul li.has-drop:focus-within .drop{display:none}
+  nav ul li.has-drop.open .drop{display:flex}
+  nav ul .drop .drop-all{display:block}
+}
+/* accessory cards + quote checkboxes */
+.acc-card img.cover{height:200px;object-fit:contain;background:#fff;padding:10px;box-sizing:border-box}
+.acc-tier{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--volt);font-weight:700;margin-bottom:4px}
+.acc-card .acc-price{font-size:22px;font-weight:800;color:var(--text);margin-bottom:16px}
+.acc-card .acc-price span{font-size:13px;color:var(--muted);font-weight:400}
+.acc-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 14px;margin:4px 0 6px;text-align:left}
+.acc-cat{grid-column:1/-1;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--volt);margin-top:8px}
+form label.acc-item{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--text);margin:3px 0;cursor:pointer}
+.acc-item input{width:auto;margin:0;padding:0;background:none;border:none;accent-color:var(--volt)}
+@media(max-width:560px){.acc-grid{grid-template-columns:1fr}}
+@media(min-width:721px){nav .wrap{max-width:100%;padding:0 12px;gap:24px;justify-content:flex-start}.brand{font-size:min(15px,1.25vw)}nav ul{gap:min(8px,.55vw);flex-wrap:nowrap;white-space:nowrap;min-width:0}nav ul a{font-size:min(14.5px,1.2vw)}.cta-btn{padding:7px 10px;font-size:min(14.5px,1.2vw)}}
+.component-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px auto}.component-links a{border:1px solid var(--volt-dim);border-radius:999px;padding:9px 15px;text-decoration:none;color:var(--text)}
+.ai{max-width:1180px;margin:auto;padding:44px 20px 76px}.ai h1{font-size:clamp(40px,7vw,76px);line-height:1.02}.ai h2{font-size:clamp(28px,4vw,42px);margin:54px 0 16px;color:var(--volt-hi)}.ai h3{font-size:22px;margin-bottom:8px}.ai p,.ai li{font-size:18px;line-height:1.75}.lead{font-size:23px!important;max-width:900px}.hero{width:100%;max-height:620px;object-fit:cover;border-radius:20px;border:1px solid var(--volt-dim);margin:28px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.card img{width:100%;height:210px;object-fit:cover;border-radius:12px;margin-bottom:14px}.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.time{border-top:4px solid var(--volt);background:var(--panel);padding:18px;border-radius:0 0 14px 14px}.year{font-size:28px;font-weight:800;color:var(--volt)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.chip{background:#20303d;border:1px solid var(--cyan);border-radius:8px;padding:8px 12px;font-family:monospace}.bar{height:18px;background:#26313b;border-radius:999px;overflow:hidden;margin:8px 0 18px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--volt))}.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-weight:700}.flow span{background:var(--panel);border:1px solid var(--volt-dim);border-radius:12px;padding:14px}.table{width:100%;border-collapse:collapse}.table th,.table td{border:1px solid var(--line);padding:12px;text-align:left;font-size:16px}.table th{color:var(--volt-hi)}details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}summary{cursor:pointer;font-weight:700;font-size:18px}.cta{text-align:center;background:var(--panel);border:1px solid var(--volt-dim);border-radius:20px;padding:34px;margin-top:54px}
+
+.tool{max-width:1180px;margin:auto;padding:44px 20px 76px;position:relative;z-index:1}
+.tool h1{font-size:clamp(40px,7vw,76px);line-height:1.02;text-align:center}
+.tool h1 span,.tool h2 span{color:var(--volt)}
+.tool h2{font-size:clamp(28px,4vw,42px);margin:54px 0 16px;color:var(--volt-hi)}
+.tool h3{font-size:22px;margin-bottom:8px}
+.tool p,.tool li{font-size:18px;line-height:1.75}
+.lead{font-size:23px!important;max-width:900px;margin:18px auto;text-align:center}
+.hero-trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1100px;margin:30px auto}
+.hero-trio img{width:100%;height:260px;object-fit:cover;border-radius:16px;filter:brightness(.84);border:1px solid var(--volt-dim)}
+.caption{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card,.panel{background:rgba(20,24,29,.94);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card img{width:100%;height:210px;object-fit:cover;border-radius:12px;margin-bottom:14px;filter:brightness(.86)}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:24px 0}
+.controls label{font-weight:700}
+.controls select,.support-form input,.support-form select,.support-form textarea{width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid #3A4148;background:#10161c;color:#fff;font:inherit}
+.fps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.fps-card{background:rgba(20,24,29,.96);border:1px solid var(--line);border-radius:16px;padding:20px}
+.fps-range{font-size:42px;font-weight:800;color:var(--volt);line-height:1.1}
+.meter{height:14px;background:#26313b;border-radius:999px;overflow:hidden;margin:14px 0}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--volt));transition:width .35s}
+.badge{display:inline-block;border:1px solid var(--cyan);color:var(--cyan);border-radius:999px;padding:5px 12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+.sample-banner{border:2px solid var(--amber);background:rgba(255,176,0,.12);border-radius:16px;padding:20px;text-align:center;font-size:20px;font-weight:700;margin:24px auto;max-width:900px}
+.stage-buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:24px 0}
+.stage-buttons button{border:1px solid var(--volt-dim);background:#10161c;color:#fff;border-radius:999px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}
+.stage-buttons button[aria-pressed="true"]{background:var(--volt);color:#111}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}
+.timeline div{border-top:4px solid #39424c;background:rgba(20,24,29,.94);padding:16px;border-radius:0 0 14px 14px}
+.timeline div.done{border-color:var(--volt)}
+.timeline div.current{border-color:var(--cyan);box-shadow:0 0 24px rgba(0,229,255,.18)}
+.big-clock{font-size:clamp(44px,8vw,84px);font-weight:800;color:var(--volt);text-align:center;line-height:1}
+.checklist{list-style:none}
+.checklist li{padding:10px 0;border-bottom:1px solid var(--line)}
+.checklist input{width:22px;height:22px;accent-color:var(--volt);vertical-align:-4px;margin-right:10px}
+.support-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.support-form .wide{grid-column:1/-1}
+.support-form textarea{min-height:150px}
+.support-form .btn-gold{color:#111}
+.support-form .btn-ghost{background:#10161c;color:#fff;cursor:pointer;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
+.support-form .btn-ghost:hover,.support-form .btn-ghost:focus-visible{background:var(--volt);color:#111;border-color:var(--volt);box-shadow:0 0 24px rgba(198,255,0,.55);transform:translateY(-2px)}
+.cta{text-align:center;background:rgba(20,24,29,.96);border:1px solid var(--volt-dim);border-radius:20px;padding:34px;margin-top:54px}
+.link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.link-grid a{display:block;background:#10161c;border:1px solid var(--volt-dim);border-radius:14px;padding:18px;text-decoration:none;color:#fff;font-weight:700;transition:background .18s,color .18s,border-color .18s,box-shadow .18s,transform .18s}
+.link-grid a:hover,.link-grid a:focus-visible{background:var(--volt);color:#111!important;border-color:var(--volt);box-shadow:0 0 24px rgba(198,255,0,.55);transform:translateY(-2px)}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border:1px solid var(--line);padding:12px;text-align:left;font-size:16px}
+.table th{color:var(--volt-hi)}
+@media(max-width:720px){.hero-trio{grid-template-columns:1fr}.hero-trio img{height:210px}.support-form{grid-template-columns:1fr}.tool{padding-left:14px;padding-right:14px}}
+
+</style>
+<style id="cu-flow-background-style">
+/* Review concept: dim flowing circuit/data streams behind the existing homepage. */
+#cu-flow-bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
+#cu-flow-shade{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 50% 18%,transparent 0,rgba(22,32,42,.02) 58%,rgba(22,32,42,.24) 100%),linear-gradient(180deg,rgba(22,32,42,.01),rgba(22,32,42,.12))}
+body>header,body>main,body>section,body>footer,body>.hero{position:relative;z-index:1}
+
+/* Brighter ordinary reading text; headings keep their existing colors. */
+body{color:#F2F7FA}
+p,li,.sub,.hero p.lead,.hero .lead2,.hero-side p,.feat p,.book p,.step p,.contact-card p,.phase p,.burn-copy p,.dl-box p,.note,footer,form label,.telemetry,.credit{color:#DCE7EE}
+.build ul li{color:#E4EDF3}
+.build ul li b,.contact-card .big{color:#FFFFFF}
+
+/* Every-page brighter ordinary reading text. Headings, buttons, links, and accent labels keep their colors. */
+:root{--text:#F4F8FB;--muted:#D9E5EE}
+body{color:#F4F8FB}
+p,li,td,th,label,small,figcaption,blockquote,dt,dd,.sub,.lead,.lead2,.note,.hint,.fineprint,.credit,.more,.soon-note,.game p,.book p,.update p,.post p,.faq p,.explain p,.store-note,.release-strip,.included,.modal-info,.empty,.tag,.udate,.k,.m-sub,.price-note,.pnote,.acc-price span,.preset span,.opt small,.hobby-strip span,.dash-title,.dash-phase,.dash-foot,.plan-sub,.plan-phase p,.next-item p,.next-head p,.preview,.pline,.diagram-url,.diagram-tabs span,.hero-side p,.feat p,.step p,.contact-card p,.phase p,.burn-copy p,.dl-box p,.telemetry,footer{color:#E2ECF3!important}
+.console-drawer p,.console-drawer li{color:#000000!important}
+@media (prefers-reduced-motion:reduce){#cu-flow-bg{opacity:.45}}
+</style>
+<style id="cu-nav-underline-style">
+nav ul a{position:relative}
+nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--volt,#C6FF00);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
+</style>
+<style id="cu-sparky-drawer-style">
+/* sparky drawer — the little box, bottom-right. Light shell (soft warm off-white, never bright white) so it stands out on the dark page. Text kept near-black and medium weight so it reads clearly. */
+.console-fab{position:fixed;right:18px;bottom:64px;z-index:90;background:var(--panel);border:1px solid var(--volt-dim);color:var(--volt);font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;font-weight:700;letter-spacing:1px;border-radius:8px;padding:10px 16px;cursor:pointer}
+.console-fab:hover{background:var(--volt);color:#111}
+.console-drawer{position:fixed;right:18px;bottom:120px;z-index:90;width:min(430px,calc(100vw - 36px));background:#E9E7DF;border:1px solid #C9C5B8;border-radius:12px;box-shadow:0 12px 44px rgba(0,0,0,.6);display:none;overflow:hidden}
+.console-drawer.open{display:block}
+.console-head{display:flex;justify-content:space-between;align-items:center;background:#DEDACD;border-bottom:1px solid #C9C5B8;padding:10px 14px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;font-weight:700;color:#000000;letter-spacing:1px}
+.console-head button{background:none;border:none;color:#3F454B;font-size:16px;cursor:pointer}
+.console-head-btns{display:flex;gap:2px;align-items:center}
+.console-head button.on{background:#C6FF00;color:#000;border-radius:6px}
+.console-head .speak-state{font-size:11px;color:#3F454B;letter-spacing:1px;min-width:24px;text-align:left}
+.console-out{padding:14px;font-size:13.5px;line-height:1.55;font-weight:500;color:#000000;max-height:320px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.console-out .msg{max-width:88%;padding:8px 12px;border-radius:10px;white-space:pre-wrap}
+.console-out .msg.bot{align-self:flex-start;background:#F7F5EE;border:1px solid #CFCABD;border-bottom-left-radius:4px}
+.console-out .msg.bot b{color:#3F6212}
+.console-out .msg.user{align-self:flex-end;background:var(--volt);border:1px solid var(--volt);color:#000000;font-weight:500;border-bottom-right-radius:4px}
+.console-out .msg.typing{color:#4A4F55;letter-spacing:2px}
+.console-out .msg a{color:#335200;text-decoration:underline}
+.console-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 10px}
+.console-chip{background:#F7F5EE;border:1px solid #C4BFB2;color:#000000;font-weight:500;border-radius:999px;padding:5px 11px;font-size:12.5px;font-family:inherit;cursor:pointer}
+.console-chip:hover{background:var(--volt);border-color:var(--volt);color:#111}
+.console-in{display:flex;align-items:center;gap:8px;border-top:1px solid #C9C5B8;padding:10px 14px}
+.console-prompt{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;color:#3F6212;flex:none}
+.console-in input{flex:1;background:none;border:none;color:#000000;font-family:"Space Grotesk",sans-serif;font-size:14px;outline:none;min-width:0}
+.console-in input::placeholder{color:#6E7378}
+.console-in button{background:none;border:none;color:#000;font-size:16px;cursor:pointer;padding:2px 4px;flex:none}
+.console-in button.listening{background:#C6FF00;border-radius:6px}
+.console-foot{border-top:1px solid #C9C5B8;padding:8px 14px;text-align:center;font-size:12.5px}
+.console-foot a{color:#3F454B;text-decoration:none}
+.console-foot a:hover{color:#335200}
+.console-foot span{color:#3F454B;font-size:11.5px}
+.console-drawer p,.console-drawer li{color:#000000!important}
+</style>
+<style id="cu-courses-nav-style">@media(min-width:721px){nav .wrap{gap:14px!important;padding:0 8px!important}.brand{font-size:min(14px,1.12vw)!important}nav ul{gap:min(6px,.42vw)!important}nav ul a{font-size:min(13.5px,1.1vw)!important}.cta-btn{padding:7px 8px!important;font-size:min(13.5px,1.1vw)!important}}</style><style id="cu-rescue-nav-style">nav ul a.rescue-link{display:inline-flex;align-items:center;gap:.25em}nav ul a.rescue-link img{width:1.55em;height:1.55em;flex:none}@media(min-width:721px){nav .wrap{width:100%!important;max-width:none!important;margin:0!important;height:clamp(62px,4.7vw,86px)!important;padding:0 clamp(10px,.9vw,22px)!important;gap:clamp(10px,1.2vw,28px)!important;justify-content:space-between!important;box-sizing:border-box}.brand{font-size:clamp(12.2px,1.22vw,23.5px)!important;letter-spacing:.02em;white-space:nowrap}nav ul{flex:1 1 auto;min-width:0;justify-content:space-between!important;gap:clamp(2px,.35vw,10px)!important;flex-wrap:nowrap!important;white-space:nowrap}nav ul>li{flex:none}nav ul a{font-size:clamp(10.2px,1vw,19.5px)!important;letter-spacing:-.02em}nav ul .drop a{font-size:clamp(13px,1vw,18px)!important}.cta-btn{padding:.48em .72em!important;font-size:clamp(10.2px,1vw,19.5px)!important}}@media(max-width:720px){.brand{font-size:18px}nav ul a{font-size:16px}nav ul a.rescue-link{display:flex}}</style><style id="cu-link-chip-style">
+/* CU link chips, sitewide Dec 13 2026: black chip, volt border, volt mono, glow on hover/focus. Paint-only hover (background/box-shadow), no layout shift. */
+a{color:var(--volt,#C6FF00);text-underline-offset:3px;transition:background .15s ease,color .15s ease,box-shadow .15s ease}
+a:focus-visible{outline:2px solid var(--volt,#C6FF00);outline-offset:2px}
+a[href^="mailto:"]:not(.ss-subject):not(.buy){font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.94em;overflow-wrap:anywhere}
+a.cu-chip-link{display:inline-block;background:#000;border:1px solid var(--volt-dim,rgba(198,255,0,.35));border-radius:8px;padding:8px 14px;font-family:"JetBrains Mono",monospace;font-size:14.5px;color:var(--volt-hi,#D9FF4D);text-decoration:none;cursor:pointer;overflow-wrap:anywhere}
+a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):hover,a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):focus-visible{background:#000;color:var(--volt-hi,#D9FF4D)!important;border-radius:6px;box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 14px rgba(198,255,0,.18);text-decoration:none}
+nav ul a{text-decoration:none}
+nav ul a:hover,nav ul a:focus-visible{background:#000!important;color:var(--volt-hi,#D9FF4D)!important;border-radius:8px;box-shadow:0 0 0 5px #000,0 0 0 6px var(--volt-dim,rgba(198,255,0,.35)),0 0 16px rgba(198,255,0,.22);text-decoration:none}
+a.brand:hover,a.brand:focus-visible{color:var(--volt-hi,#D9FF4D);text-shadow:0 0 14px rgba(198,255,0,.45);text-decoration:none}
+.cta-btn:hover,.cta-btn:focus-visible,.btn-gold:hover,.btn-gold:focus-visible,.course-cta:hover,.course-cta:focus-visible,.merch-cta:hover,.merch-cta:focus-visible,.buy:hover,.buy:focus-visible,.tool-link:hover,.tool-link:focus-visible{box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 22px rgba(198,255,0,.45)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--volt,#C6FF00);color:var(--volt-hi,#D9FF4D);box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 18px rgba(198,255,0,.3)}
+a:has(>img):hover,a:has(>img):focus-visible{border-radius:8px;box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 16px rgba(198,255,0,.25)}
+.bento-card:hover,.bento-card:focus-visible,.merch-product:hover,.merch-product:focus-visible{border-color:var(--volt,#C6FF00);box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 20px rgba(198,255,0,.25)}
+.console-drawer a{color:#2E4D00}
+.console-drawer a:hover,.console-drawer a:focus-visible{background:#FFFDF4!important;color:#243B00!important;border-radius:6px;box-shadow:0 0 0 1px #7A9A00,0 0 12px rgba(122,154,0,.45);text-decoration:none}
+@media (prefers-reduced-motion:reduce){a{transition:none}}
+/* Hero/final CTA chips Dec 13 2026: filled volt hero buttons become black chips, volt border/text, glow on hover/focus. Font, size, padding preserved. */
+nav .cta-btn,.hero .btn-gold,.hero .btn-ghost,.course-hero .course-cta,.course-panel .course-cta,.final .course-cta,.merch-cta,.cta .btn-gold,.cta .btn-ghost,.cta-card .btn-gold,.cta-card .btn-ghost,.cta-row .btn-gold,.cta-row .btn-ghost,.dl-box .btn-gold,.tool .panel a.btn-gold,.tool .panel a.btn-ghost,section>.wrap>p>.btn-gold,section>.wrap>div>.btn-gold,section>.wrap>div>p>.btn-gold{background:#000!important;color:var(--volt-hi,#D9FF4D)!important;border:1px solid var(--volt-dim,rgba(198,255,0,.35));text-decoration:none;transition:background .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease}
+nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .course-cta:hover,.course-panel .course-cta:hover,.final .course-cta:hover,.merch-cta:hover,.cta .btn-gold:hover,.cta .btn-ghost:hover,.cta-card .btn-gold:hover,.cta-card .btn-ghost:hover,.cta-row .btn-gold:hover,.cta-row .btn-ghost:hover,.dl-box .btn-gold:hover,.tool .panel a.btn-gold:hover,.tool .panel a.btn-ghost:hover,nav .cta-btn:focus-visible,.hero .btn-gold:focus-visible,.hero .btn-ghost:focus-visible,.course-hero .course-cta:focus-visible,.course-panel .course-cta:focus-visible,.final .course-cta:focus-visible,.merch-cta:focus-visible,.cta .btn-gold:focus-visible,.cta .btn-ghost:focus-visible,.cta-card .btn-gold:focus-visible,.cta-card .btn-ghost:focus-visible,.cta-row .btn-gold:focus-visible,.cta-row .btn-ghost:focus-visible,.dl-box .btn-gold:focus-visible,.tool .panel a.btn-gold:focus-visible,.tool .panel a.btn-ghost:focus-visible,section>.wrap>p>.btn-gold:hover,section>.wrap>div>.btn-gold:hover,section>.wrap>div>p>.btn-gold:hover,section>.wrap>p>.btn-gold:focus-visible,section>.wrap>div>.btn-gold:focus-visible,section>.wrap>div>p>.btn-gold:focus-visible{background:#10161c!important;color:var(--volt-hi,#D9FF4D)!important;border-color:var(--volt,#C6FF00);box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 18px rgba(198,255,0,.35);text-decoration:none}
+</style>
+<style id="cu-copypaste-style">.console-out,.console-out .msg,.chat-log,.chat-log .msg,#consoleInput,#chatInput,#term{user-select:text!important;-webkit-user-select:text!important}.console-out ::selection,.chat-log ::selection{background:#C6FF00;color:#000}</style><script id="cu-nav-top">/* Page links land at the top; intentional section anchors (Builds, How to Order, Get a Quote) keep their fragment. */if(!location.hash){if("scrollRestoration" in history)history.scrollRestoration="manual";window.scrollTo(0,0);}</script>
+<style>
+.cu-privacy{border:2px solid var(--volt);border-radius:12px;padding:18px 20px;background:rgba(198,255,0,.06);margin:18px 0}
+.cu-privacy b{color:var(--volt)}
+table.cu-compare{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+table.cu-compare th,table.cu-compare td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.cu-compare th{background:var(--panel2);color:var(--volt)}
+table.cu-compare td:first-child{font-weight:700;color:var(--text)}
+.cu-sample{border:1px solid var(--line);border-radius:12px;padding:22px;background:var(--panel);margin:16px 0}
+.cu-sample h3{color:var(--volt);margin:18px 0 6px}
+.cu-sample .kicker{font-family:"JetBrains Mono",monospace;letter-spacing:2px;font-size:12px;color:var(--muted)}
+.cu-scroll{overflow-x:auto;background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:8px 12px;margin:16px 0}
+table.cu-compare{margin:8px 0;background:#000}
+table.cu-compare th,table.cu-compare td{background:#000}
+/* Solid black text background (Anthony, Dec 13 2026): same treatment as .course-lead-black elsewhere on the site. */
+section.tool>h1,section.tool>h2,section.tool>p{background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:24px 28px}
+section.tool>p{margin:16px 0}
+section.tool>p.lead{margin:18px auto}
+section.tool .panel{background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:24px 28px}
+footer .wrap{background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:24px 28px}
+/* No bright links (Anthony, Dec 13 2026): plain text links muted with a dim volt underline; buttons/chips keep chip style. */
+section.tool a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link),footer a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link):not(:has(>img)){color:#A9BCCB;text-decoration:underline;text-decoration-color:rgba(198,255,0,.45);text-underline-offset:3px}
+section.tool a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link):hover,section.tool a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link):focus-visible,footer a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link):not(:has(>img)):hover,footer a:not(.brand):not(.cta-btn):not(.btn-gold):not(.btn-ghost):not(.course-cta):not(.merch-cta):not(.buy):not(.bento-card):not(.merch-product):not(.tool-link):not(.ss-subject):not(.cu-chip-link):not(:has(>img)):focus-visible{color:#C7D6E2!important;text-decoration:underline;text-decoration-color:rgba(198,255,0,.7);text-underline-offset:3px}
+</style>
+<style id="cu-news-nav-wrap">/* CU News nav item (Anthony, Dec 13 2026): wrap gracefully instead of crowding. */@media (max-width:1150px){nav .wrap{height:auto!important;min-height:60px;flex-wrap:wrap;padding-top:8px!important;padding-bottom:8px!important}nav ul{flex-wrap:wrap!important;white-space:normal!important;row-gap:6px}}</style><style>
+.cu-news-entry{margin:16px 0}
+.cu-news-entry h3{margin:6px 0 8px}
+.cu-news-meta{font-family:"JetBrains Mono",monospace;letter-spacing:1px;font-size:12.5px;color:var(--muted);margin:0}
+.cu-news-source{font-size:14px;color:var(--muted)}
+.cu-news-hero,.cu-news-banner{display:block;width:100%;height:auto;border:1px solid rgba(198,255,0,.35);border-radius:14px;background:#000;margin:14px 0}
+.cu-news-entry{overflow:hidden}
+.cu-news-fig{float:right;width:min(300px,42%);margin:4px 0 10px 18px}
+.cu-news-thumb{display:block;width:100%;height:auto;border:1px solid rgba(198,255,0,.35);border-radius:10px;background:#000}
+.cu-news-credit{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.45}
+.cu-news-widefig{margin:14px 0}
+.cu-news-widefig .cu-news-hero,.cu-news-widefig .cu-news-banner{margin:0}
+@media (max-width:640px){.cu-news-fig{float:none;width:100%;margin:0 0 12px}}
+.cu-news-search{background:#000;border:1px solid rgba(198,255,0,.35);border-radius:16px;padding:20px;margin:18px 0}
+.cu-news-search label{display:block;font-weight:700;margin:0 0 6px}
+.cu-news-search input,.cu-news-search select{width:100%;box-sizing:border-box;background:#000;color:#E8EEF2;border:1px solid rgba(169,188,203,.55);border-radius:8px;padding:11px 12px;font:inherit;margin:0 0 12px}
+.cu-news-search .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.cu-news-search .row{grid-template-columns:1fr}}
+.cu-news-count{color:var(--muted);margin:4px 0 0}
+.cu-news-sources{columns:2;column-gap:36px;margin:10px 0;padding-left:20px}
+@media (max-width:640px){.cu-news-sources{columns:1}}
+</style>
+<style id="cu-toned-links">
+/* CU News / tonight pages: chip + button links toned down too (Anthony, Dec 13 2026 — bright link hurt his eyes). */
+section.tool a.btn-gold,section.tool a.cu-chip-link,section.tool a.btn-ghost{color:#A9BCCB!important;background:#000!important;border:1px solid rgba(198,255,0,.35)!important;text-decoration:none}
+section.tool a.btn-gold:hover,section.tool a.cu-chip-link:hover,section.tool a.btn-ghost:hover,section.tool a.btn-gold:focus-visible,section.tool a.cu-chip-link:focus-visible,section.tool a.btn-ghost:focus-visible{color:#C7D6E2!important;border-color:rgba(198,255,0,.55)!important}
+nav ul a[aria-current="page"]{color:#A9BCCB!important;text-decoration:underline;text-decoration-color:rgba(198,255,0,.45);text-underline-offset:4px}
+</style></head>
+<body>
+<canvas id="cu-flow-bg" aria-hidden="true"></canvas><div id="cu-flow-shade" aria-hidden="true"></div>
+
+<nav><div class="nav-progress" id="navProgress"></div><div class="wrap">
+  <a class="brand" href="index.html">COMPUTERS <span>UNLIMITED</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">☰</button>
+  <ul id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#builds">Builds</a></li>
+    <li><a href="estimator.html">Estimator</a></li>
+    <li><a href="builder.html">Parts Picker</a></li>
+    <li class="has-drop"><a href="accessories.html">Accessories ▾</a>
+      <ul class="drop">
+        <li class="drop-all"><a href="accessories.html">All Accessories</a></li>
+        <li><a href="keyboard.html">Keyboard</a></li>
+        <li><a href="mouse.html">Mouse</a></li>
+        <li><a href="monitor.html">Monitor</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="headphones.html">Headphones</a></li>
+      </ul>
+    </li>
+    <li><a href="courses.html" style="font-weight:800">CU Academy</a></li>
+    <li><a href="hardware.html">Blog</a></li>
+    <li><a href="latest.html" aria-current="page">CU News</a></li>
+    <li><a href="updates.html">Updates</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="tech-support.html">I.T.</a></li>
+    <li><a href="sparky.html">⚡ Ask Sparky</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="merchandise.html">Merch</a></li>
+    <li><a href="software.html">Software</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="index.html#order">How to Order</a></li>
+    <li><a href="index.html#contact" class="cta-btn">Get a Quote</a></li>
+  </ul>
+</div></nav>
+
+<main><section class="tool">
+<h1>CU <span>News</span></h1>
+<figure class="cu-news-widefig"><img class="cu-news-hero" src="news-art/news-hero.jpg" alt="Cleanroom researcher holding a silicon wafer" width="1200" height="420"><figcaption class="cu-news-credit">Photo: U.S. Department of Energy, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Silicon_wafer_researcher.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="lead">The latest in computers and academics in general — chips, Synthetic Intelligence, education, and the credentials that tie learning to work. Every entry is dated and sourced, and we say plainly what is <b>confirmed</b>, what is merely <b>reported</b>, and what is a <b>forecast</b>. No hype, no rented urgency.</p>
+<p>This page refreshes as real news lands — newest first, older entries stay below as the archive. The month's best items feed <a href="newsletter.html"><b>The Bench Letter</b></a>, our monthly newsletter. For guides instead of news, see the <a href="hardware.html">Computers Unlimited Blog</a>; for Computers Unlimited's own announcements, see <a href="updates.html">Updates</a>.</p>
+<h2>Search the <span>archive</span></h2>
+<div class="cu-news-search" id="cu-news-search">
+<p>Search every CU News entry by word — any order, punctuation ignored — or filter by section and by whether an item is confirmed, reported, or a forecast. The full structured archive also lives on GitHub: <a href="https://github.com/agonzalez999/cu-news-archive" rel="noopener">Searchable archive on GitHub</a>. Ask Sparky (bottom corner) can help you research anything you find here.</p>
+<label for="cu-news-q">Search entries</label>
+<input id="cu-news-q" type="search" placeholder="Try: TSMC, Pell, memory, credentials…" autocomplete="off">
+<div class="row">
+<div><label for="cu-news-section">Section</label>
+<select id="cu-news-section"><option value="">Computers &amp; Academics</option><option value="computers">Computers</option><option value="academics">Academics</option></select></div>
+<div><label for="cu-news-status">Status</label>
+<select id="cu-news-status"><option value="">Confirmed, reported &amp; forecast</option><option value="confirmed">Confirmed</option><option value="reported">Reported</option><option value="forecast">Forecast</option></select></div>
+</div>
+<p class="cu-news-count" id="cu-news-count" aria-live="polite"></p>
+<noscript><p>Search needs JavaScript; every entry is listed below in full either way.</p></noscript>
+</div>
+<script type="application/json" id="cu-news-archive-data">{"schema": "cu-news-archive/1", "title": "CU News Archive — Computers Unlimited", "page": "https://computersunlimited.neocities.org/latest.html", "repository": "https://github.com/agonzalez999/cu-news-archive", "note": "Dated, sourced CU News entries. Status is confirmed, reported, or forecast; never treat a forecast as a result.", "entries": [{"date": "2026-12-11", "date_label": "December 11, 2026", "section": "computers", "headline": "A photonic chip reprogrammed with light alone", "summary": "EPFL researchers wrote, erased, and rewrote a pattern inside a lithium niobate ring resonator using light itself, linking its resonances into a switchable “photonic molecule” that held its setting for hours after the writing light went off. It is a laboratory demonstration, not a product — but reprogrammable optical circuits that need no constant power are exactly the kind of quiet breakthrough worth watching. The work was published in Science Advances on December 11.", "source": "Terra World News, reporting EPFL / Science Advances", "source_url": "https://terraworldnews.com/en/news/2026/12/12/epfl-photonik-lithiumniobat-licht", "status": "Confirmed — peer-reviewed", "status_category": "confirmed", "image": "news-art/news-photonic-chip.jpg", "image_alt": "Researcher in laser safety goggles aligning optics on a laboratory bench", "credit": "Photo: Idaho National Laboratory, CC BY 2.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Laser_Optics_-_Idaho_National_Laboratory.jpg"}, {"date": "2026-12-09", "date_label": "December 9, 2026", "section": "academics", "headline": "Workforce credentials get a public-sector platform", "summary": "Alison and Carahsoft launched Workforce Certified, a platform letting public workforce agencies assign career-focused courses, track completions, and report credential attainment, drawing on more than 6,000 CPD-accredited courses. It follows U.S. Department of Labor guidance on high-quality credentials — career relevance, measurable outcomes, portability, stackability. The direction of travel is clear: short, verifiable, job-tied learning keeps gaining ground.", "source": "GlobeNewswire release, December 9, 2026", "source_url": "https://lifestyle.middletownlifemagazine.com/story/884046/alison-launches-workforce-certified-platform-to-expand-access-to-career-ready-credentials-across-the-public-sector/", "status": "Confirmed — company announcement", "status_category": "confirmed", "image": "news-art/news-credentials.jpg", "image_alt": "Students and instructors in discussion at Delaware Technical Community College", "credit": "Photo: U.S. Department of Education, CC BY 2.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:02192015_-_AD_-_Delaware_Technical_Community_College_12.jpg"}, {"date": "2026-12-08", "date_label": "December 8, 2026", "section": "computers", "headline": "Samsung bets $14.5 billion on cooling the SI data center", "summary": "Samsung Electronics signed a definitive agreement to acquire Modexus Solutions, the Wisconsin thermal-management maker, for about $14.5 billion in cash — its largest acquisition ever. The prize is not chips or models; it is the chillers that keep SI data centers from overheating. Closing is expected in mid-2027, subject to shareholder and regulatory approvals, so this is agreed, not done.", "source": "Samsung Global Newsroom announcement, via reporting of the December 8–9 releases", "source_url": "https://www.vlsi.kr/en/samsung-modexus-14-5b-cooling-deal-en/", "status": "Confirmed — agreement signed, not closed", "status_category": "confirmed", "image": "news-art/news-cooling.jpg", "image_alt": "Rows of blue-lit server racks inside a data center", "credit": "Photo: BalticServers.com, CC BY-SA 3.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"}, {"date": "2026-12-08", "date_label": "December 8, 2026", "section": "academics", "headline": "Missouri becomes the tenth Workforce Pell state", "summary": "The U.S. Department of Education approved Moberly Area Community College's Phlebotomy Technician program for Workforce Pell, making Missouri the tenth state where eligible students can use Pell Grants for approved short-term workforce programs of 8–15 weeks. This is the policy to watch for anyone running short, job-tied courses: federal money is learning to follow credentials, not only degrees.", "source": "U.S. Department of Education press release", "source_url": "https://www.ed.gov/about/news/press-release/us-department-of-education-approves-workforce-pell-grant-program-missouri", "status": "Confirmed — federal announcement", "status_category": "confirmed", "image": "news-art/news-pell.jpg", "image_alt": "Students at computer desks in a community college classroom in Springfield, Missouri", "credit": "Photo: Patrick Needham, CC BY-SA 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Classroom_at_OTC-Springfield.jpg"}, {"date": "2026-12-07", "date_label": "December 7, 2026", "section": "academics", "headline": "Semiconductor industry launches its own technician credentials", "summary": "The SEMI Foundation launched three workforce assessments through NOCTI: two $50 micro-credentials (cleanroom operations and safety; fab maintenance, tools, and metrology) and an Equipment Maintenance Technician certification whose $70 knowledge exam is open now, with a hands-on practical to follow. Industry-defined, priced for working people, aimed at a projected shortfall of 127,000–157,000 semiconductor workers through 2030 — this is what a serious credential looks like.", "source": "SEMI Foundation via PR Newswire, December 7, 2026", "source_url": "https://www.prnewswire.com/in/news-releases/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-us-workforce-readiness-302958520.html", "status": "Confirmed — industry announcement", "status_category": "confirmed", "image": "news-art/news-semi-credentials.jpg", "image_alt": "Technician in a full cleanroom suit working with semiconductor equipment", "credit": "Photo: Aileen Devlin / Jefferson Lab, Public domain, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Semiconductor_clean_room.jpg"}, {"date": "2026-12-06", "date_label": "December 6, 2026", "section": "computers", "headline": "Intel documents a Hyper-Threading erratum — and marks it “No Fix”", "summary": "Intel's November 2026 specification updates add a Hyper-Threading erratum for 12th, 13th, and 14th Gen Core processors (plus Meteor Lake and some Core Ultra 200U chips): under certain conditions, one thread can delay its sibling thread on the same core. “No Fix” means no silicon change is planned, though Intel says a BIOS mitigation may be possible. No frequency or delay figures were published, and Intel has not told users to change any settings — we will say so here if that changes.", "source": "Notebookcheck reporting on Intel's specification updates", "source_url": "https://totheknow.com/intel-hyper-threading-bug-no-fix/", "status": "Confirmed — Intel documentation", "status_category": "confirmed", "image": "news-art/news-hyperthreading.jpg", "image_alt": "Intel Core i7-12700K processor, underside contacts facing the camera", "credit": "Photo: Eric Gaba, CC BY-SA 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_12700K_Alder_Lake_perspective.jpg"}, {"date": "2026-12-04", "date_label": "December 4, 2026", "section": "computers", "headline": "TSMC breaks ground on its fifth Arizona fab", "summary": "TSMC broke ground on its fifth advanced semiconductor fab in Phoenix and dedicated an expanded South Campus, bringing the site to a unified 2,000 acres planned for 4nm, 3nm, 2nm, and upcoming A14 technologies with advanced packaging on U.S. soil. A groundbreaking is the start of construction, not production — leading-edge fabs take years — but the center of gravity of chipmaking keeps moving toward American ground.", "source": "TSMC press release, December 4, 2026", "source_url": "https://pr.tsmc.com/system/files/newspdf/attachment/dcb05e17d9aab0396a17d566d18180daa22cf0cf/TSMC%20Celebrates%20Continued%20U.S.%20Expansion%20%28E%29_final_wmn.pdf", "status": "Confirmed — company announcement", "status_category": "confirmed", "image": "news-art/news-fab.jpg", "image_alt": "Aerial view of TSMC Fab 21 construction in the Arizona desert", "credit": "Photo: Hunter Trick, CC BY-SA 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg"}, {"date": "2026-12-01", "date_label": "December 1, 2026", "section": "computers", "headline": "Chip sales forecast to more than double in 2026, driven by memory", "summary": "World Semiconductor Trade Statistics raised its autumn forecast: global chip sales up about 127% in 2026 to roughly $1.8 trillion, with memory alone passing $1 trillion for the first time on SI data-center demand for high-bandwidth memory. Treat the number as what it is — a forecast built on SI spending continuing — but the direction matters at the workbench: memory is where the money, and the price pressure, now lives.", "source": "WSTS Autumn 2026 forecast, December 1, 2026", "source_url": "https://anysilicon.com/news/global-semiconductor-market-more-than-doubles-to-usd-1-8-trillion-in-2026-projected-to-reach-usd-2-6-trillion-in-2027/", "status": "Forecast — not a result", "status_category": "forecast", "image": "news-art/news-forecast.jpg", "image_alt": "DDR5 memory modules on a workbench", "credit": "Photo: Sebastiaan Broekhoven / ITEagle Europe, CC BY-SA 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:TWSC_8GB_DDR5-4800_SO-DIMM_memory_module_-_rear_view.jpg"}, {"date": "2026-12-01", "date_label": "December 1, 2026", "section": "computers", "headline": "Waymo picks AMD processors to help drive its robotaxis", "summary": "Waymo and AMD announced a multiyear partnership: AMD embedded x86 processors will support perception, planning, and real-time vehicle control in Waymo's autonomous driving platform as the service scales beyond its current cities. Neither company named the chip model or the deal's value. The honest read: the computer in the car is becoming as important as the car.", "source": "Waymo announcement, December 1, 2026, via TechNode Global", "source_url": "https://technode.global/2026/12/02/u-s-autonomous-ride-hailing-firm-waymo-selects-amd-embedded-chips-in-multiyear-deal/", "status": "Confirmed — company announcement", "status_category": "confirmed", "image": "news-art/news-robotaxi.jpg", "image_alt": "A white Waymo self-driving car on a tree-lined street", "credit": "Photo: Grendelkhan, CC BY-SA 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg"}, {"date": "2026-11-30", "date_label": "November 30, 2026", "section": "academics", "headline": "Purdue puts $25 million behind SI fluency and critical thinking", "summary": "Lilly Endowment awarded Purdue $25 million over three years to weave critical thinking and responsible SI use into courses across its campuses, tied to a new SI competency requirement for incoming undergraduates, plus an Indiana SI workforce hub with stackable credentials. Note the order of operations: judgment first, tools second. That is the right way around, and it is how we teach here too.", "source": "Purdue University, November 30, 2026", "source_url": "https://engineering.purdue.edu/ai_initiatives/news-events", "status": "Confirmed — university announcement", "status_category": "confirmed", "image": "news-art/news-si-fluency.jpg", "image_alt": "The Physics Building at Purdue University", "credit": "Photo: Julian Herzog, CC BY 4.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:Physics_Building_Purdue_University_2016_01.jpg"}, {"date": "2026-11-30", "date_label": "November 30, 2026", "section": "academics", "headline": "Alabama opens a career-technical center built for the trades", "summary": "The Heman Drummond Center of Innovation in Jasper, Alabama opened its doors to the community on November 30: a state-of-the-art career and technical education facility for Walker County students, spanning fields from welding and automotive to health sciences, with more than 900 students anticipated. Close to home and worth saluting — skilled hands are an education, not a consolation prize.", "source": "Walker Area Community Foundation", "source_url": "https://www.linkedin.com/posts/walker-area-community-foundation_this-week-on-walker-wednesday-were-once-activity-7528811760523341824-HgcD", "status": "Confirmed — community announcement", "status_category": "confirmed", "image": "news-art/news-career-center.jpg", "image_alt": "Welding students at work in a college trades shop", "credit": "Photo: COD Newsroom, College of DuPage, CC BY 2.0, via Wikimedia Commons", "credit_url": "https://commons.wikimedia.org/wiki/File:College_of_DuPage_Student_Tackles_Large_Welding_Project_2015_1_(17147298089).jpg"}]}</script>
+<script>
+(function(){
+ function norm(t){return ' '+String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/c\+\+/g,'cplusplus').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()+' ';}
+ var q=document.getElementById('cu-news-q'),sec=document.getElementById('cu-news-section'),st=document.getElementById('cu-news-status'),count=document.getElementById('cu-news-count');
+ var entries=[].slice.call(document.querySelectorAll('.cu-news-entry'));
+ entries.forEach(function(e){e.dataset.norm=norm(e.dataset.search||e.textContent);});
+ function run(){
+   var words=norm(q.value).trim().split(' ').filter(Boolean),shown=0;
+   entries.forEach(function(e){
+     var ok=(!sec.value||e.dataset.section===sec.value)&&(!st.value||e.dataset.status===st.value)&&words.every(function(w){return e.dataset.norm.indexOf(w)!==-1;});
+     e.style.display=ok?'':'none'; if(ok)shown++;
+   });
+   count.textContent=shown===entries.length?('Showing all '+entries.length+' entries.'):('Showing '+shown+' of '+entries.length+' entries'+(shown===0?' — try fewer words.':'.'));
+ }
+ [q,sec,st].forEach(function(el){el.addEventListener('input',run);el.addEventListener('change',run);});
+ run();
+})();
+</script>
+<h2>Computers</h2>
+<figure class="cu-news-widefig"><img class="cu-news-banner" src="news-art/news-section-computers.jpg" alt="Inside a desktop PC — motherboard, cables, and drive bays" width="1200" height="300" loading="lazy"><figcaption class="cu-news-credit">Photo: Kurt Kaiser, CC0, via <a href="https://commons.wikimedia.org/wiki/File:Computer_motherboard_11.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<!-- CU-NEWS:COMPUTERS:NEWEST-FIRST — prepend new computer entries directly below this line -->
+<!-- CU-NEWS-ENTRY 2026-12-11 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="confirmed" data-date="2026-12-11" data-search="A photonic chip reprogrammed with light alone EPFL researchers wrote, erased, and rewrote a pattern inside a lithium niobate ring resonator using light itself, linking its resonances into a switchable “photonic molecule” that held its setting for hours after the writing light went off. It is a laboratory demonstration, not a product — but reprogrammable optical circuits that need no constant power are exactly the kind of quiet breakthrough worth watching. The work was published in Science Advances on December 11. Terra World News, reporting EPFL / Science Advances Confirmed — peer-reviewed December 11, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-photonic-chip.jpg" alt="Researcher in laser safety goggles aligning optics on a laboratory bench" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Idaho National Laboratory, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Laser_Optics_-_Idaho_National_Laboratory.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-11">December 11, 2026</time> · <b>Confirmed — peer-reviewed</b></p>
+<h3>A photonic chip reprogrammed with light alone</h3>
+<p>EPFL researchers wrote, erased, and rewrote a pattern inside a lithium niobate ring resonator using light itself, linking its resonances into a switchable “photonic molecule” that held its setting for hours after the writing light went off. It is a laboratory demonstration, not a product — but reprogrammable optical circuits that need no constant power are exactly the kind of quiet breakthrough worth watching. The work was published in <i>Science Advances</i> on December 11.</p>
+<p class="cu-news-source">Source: <a href="https://terraworldnews.com/en/news/2026/12/12/epfl-photonik-lithiumniobat-licht" rel="noopener">Terra World News, reporting EPFL / Science Advances</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-08 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="confirmed" data-date="2026-12-08" data-search="Samsung bets $14.5 billion on cooling the SI data center Samsung Electronics signed a definitive agreement to acquire Modexus Solutions, the Wisconsin thermal-management maker, for about $14.5 billion in cash — its largest acquisition ever. The prize is not chips or models; it is the chillers that keep SI data centers from overheating. Closing is expected in mid-2027, subject to shareholder and regulatory approvals, so this is agreed, not done. Samsung Global Newsroom announcement, via reporting of the December 8–9 releases Confirmed — agreement signed, not closed December 8, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-cooling.jpg" alt="Rows of blue-lit server racks inside a data center" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: BalticServers.com, CC BY-SA 3.0, via <a href="https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-08">December 8, 2026</time> · <b>Confirmed — agreement signed, not closed</b></p>
+<h3>Samsung bets $14.5 billion on cooling the SI data center</h3>
+<p>Samsung Electronics signed a definitive agreement to acquire Modexus Solutions, the Wisconsin thermal-management maker, for about $14.5 billion in cash — its largest acquisition ever. The prize is not chips or models; it is the chillers that keep SI data centers from overheating. Closing is expected in mid-2027, subject to shareholder and regulatory approvals, so this is agreed, not done.</p>
+<p class="cu-news-source">Source: <a href="https://www.vlsi.kr/en/samsung-modexus-14-5b-cooling-deal-en/" rel="noopener">Samsung Global Newsroom announcement, via reporting of the December 8–9 releases</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-06 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="confirmed" data-date="2026-12-06" data-search="Intel documents a Hyper-Threading erratum — and marks it “No Fix” Intel&#x27;s November 2026 specification updates add a Hyper-Threading erratum for 12th, 13th, and 14th Gen Core processors (plus Meteor Lake and some Core Ultra 200U chips): under certain conditions, one thread can delay its sibling thread on the same core. “No Fix” means no silicon change is planned, though Intel says a BIOS mitigation may be possible. No frequency or delay figures were published, and Intel has not told users to change any settings — we will say so here if that changes. Notebookcheck reporting on Intel&#x27;s specification updates Confirmed — Intel documentation December 6, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-hyperthreading.jpg" alt="Intel Core i7-12700K processor, underside contacts facing the camera" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Eric Gaba, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Intel_CPU_Core_i7_12700K_Alder_Lake_perspective.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-06">December 6, 2026</time> · <b>Confirmed — Intel documentation</b></p>
+<h3>Intel documents a Hyper-Threading erratum — and marks it “No Fix”</h3>
+<p>Intel's November 2026 specification updates add a Hyper-Threading erratum for 12th, 13th, and 14th Gen Core processors (plus Meteor Lake and some Core Ultra 200U chips): under certain conditions, one thread can delay its sibling thread on the same core. “No Fix” means no silicon change is planned, though Intel says a BIOS mitigation may be possible. No frequency or delay figures were published, and Intel has not told users to change any settings — we will say so here if that changes.</p>
+<p class="cu-news-source">Source: <a href="https://totheknow.com/intel-hyper-threading-bug-no-fix/" rel="noopener">Notebookcheck reporting on Intel's specification updates</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-04 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="confirmed" data-date="2026-12-04" data-search="TSMC breaks ground on its fifth Arizona fab TSMC broke ground on its fifth advanced semiconductor fab in Phoenix and dedicated an expanded South Campus, bringing the site to a unified 2,000 acres planned for 4nm, 3nm, 2nm, and upcoming A14 technologies with advanced packaging on U.S. soil. A groundbreaking is the start of construction, not production — leading-edge fabs take years — but the center of gravity of chipmaking keeps moving toward American ground. TSMC press release, December 4, 2026 Confirmed — company announcement December 4, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-fab.jpg" alt="Aerial view of TSMC Fab 21 construction in the Arizona desert" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Hunter Trick, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-04">December 4, 2026</time> · <b>Confirmed — company announcement</b></p>
+<h3>TSMC breaks ground on its fifth Arizona fab</h3>
+<p>TSMC broke ground on its fifth advanced semiconductor fab in Phoenix and dedicated an expanded South Campus, bringing the site to a unified 2,000 acres planned for 4nm, 3nm, 2nm, and upcoming A14 technologies with advanced packaging on U.S. soil. A groundbreaking is the start of construction, not production — leading-edge fabs take years — but the center of gravity of chipmaking keeps moving toward American ground.</p>
+<p class="cu-news-source">Source: <a href="https://pr.tsmc.com/system/files/newspdf/attachment/dcb05e17d9aab0396a17d566d18180daa22cf0cf/TSMC%20Celebrates%20Continued%20U.S.%20Expansion%20%28E%29_final_wmn.pdf" rel="noopener">TSMC press release, December 4, 2026</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-01 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="forecast" data-date="2026-12-01" data-search="Chip sales forecast to more than double in 2026, driven by memory World Semiconductor Trade Statistics raised its autumn forecast: global chip sales up about 127% in 2026 to roughly $1.8 trillion, with memory alone passing $1 trillion for the first time on SI data-center demand for high-bandwidth memory. Treat the number as what it is — a forecast built on SI spending continuing — but the direction matters at the workbench: memory is where the money, and the price pressure, now lives. WSTS Autumn 2026 forecast, December 1, 2026 Forecast — not a result December 1, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-forecast.jpg" alt="DDR5 memory modules on a workbench" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Sebastiaan Broekhoven / ITEagle Europe, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:TWSC_8GB_DDR5-4800_SO-DIMM_memory_module_-_rear_view.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-01">December 1, 2026</time> · <b>Forecast — not a result</b></p>
+<h3>Chip sales forecast to more than double in 2026, driven by memory</h3>
+<p>World Semiconductor Trade Statistics raised its autumn forecast: global chip sales up about 127% in 2026 to roughly $1.8 trillion, with memory alone passing $1 trillion for the first time on SI data-center demand for high-bandwidth memory. Treat the number as what it is — a forecast built on SI spending continuing — but the direction matters at the workbench: memory is where the money, and the price pressure, now lives.</p>
+<p class="cu-news-source">Source: <a href="https://anysilicon.com/news/global-semiconductor-market-more-than-doubles-to-usd-1-8-trillion-in-2026-projected-to-reach-usd-2-6-trillion-in-2027/" rel="noopener">WSTS Autumn 2026 forecast, December 1, 2026</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-01 -->
+<article class="panel cu-news-entry" data-section="computers" data-status="confirmed" data-date="2026-12-01" data-search="Waymo picks AMD processors to help drive its robotaxis Waymo and AMD announced a multiyear partnership: AMD embedded x86 processors will support perception, planning, and real-time vehicle control in Waymo&#x27;s autonomous driving platform as the service scales beyond its current cities. Neither company named the chip model or the deal&#x27;s value. The honest read: the computer in the car is becoming as important as the car. Waymo announcement, December 1, 2026, via TechNode Global Confirmed — company announcement December 1, 2026 computers">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-robotaxi.jpg" alt="A white Waymo self-driving car on a tree-lined street" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Grendelkhan, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-01">December 1, 2026</time> · <b>Confirmed — company announcement</b></p>
+<h3>Waymo picks AMD processors to help drive its robotaxis</h3>
+<p>Waymo and AMD announced a multiyear partnership: AMD embedded x86 processors will support perception, planning, and real-time vehicle control in Waymo's autonomous driving platform as the service scales beyond its current cities. Neither company named the chip model or the deal's value. The honest read: the computer in the car is becoming as important as the car.</p>
+<p class="cu-news-source">Source: <a href="https://technode.global/2026/12/02/u-s-autonomous-ride-hailing-firm-waymo-selects-amd-embedded-chips-in-multiyear-deal/" rel="noopener">Waymo announcement, December 1, 2026, via TechNode Global</a></p>
+</article>
+
+<h2>Academics</h2>
+<figure class="cu-news-widefig"><img class="cu-news-banner" src="news-art/news-section-academics.jpg" alt="University mathematics lecture, blackboards full of equations" width="1200" height="300" loading="lazy"><figcaption class="cu-news-credit">Photo: Tungsten, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<!-- CU-NEWS:ACADEMICS:NEWEST-FIRST — prepend new academics entries directly below this line -->
+<!-- CU-NEWS-ENTRY 2026-12-09 -->
+<article class="panel cu-news-entry" data-section="academics" data-status="confirmed" data-date="2026-12-09" data-search="Workforce credentials get a public-sector platform Alison and Carahsoft launched Workforce Certified, a platform letting public workforce agencies assign career-focused courses, track completions, and report credential attainment, drawing on more than 6,000 CPD-accredited courses. It follows U.S. Department of Labor guidance on high-quality credentials — career relevance, measurable outcomes, portability, stackability. The direction of travel is clear: short, verifiable, job-tied learning keeps gaining ground. GlobeNewswire release, December 9, 2026 Confirmed — company announcement December 9, 2026 academics">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-credentials.jpg" alt="Students and instructors in discussion at Delaware Technical Community College" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: U.S. Department of Education, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:02192015_-_AD_-_Delaware_Technical_Community_College_12.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-09">December 9, 2026</time> · <b>Confirmed — company announcement</b></p>
+<h3>Workforce credentials get a public-sector platform</h3>
+<p>Alison and Carahsoft launched Workforce Certified, a platform letting public workforce agencies assign career-focused courses, track completions, and report credential attainment, drawing on more than 6,000 CPD-accredited courses. It follows U.S. Department of Labor guidance on high-quality credentials — career relevance, measurable outcomes, portability, stackability. The direction of travel is clear: short, verifiable, job-tied learning keeps gaining ground.</p>
+<p class="cu-news-source">Source: <a href="https://lifestyle.middletownlifemagazine.com/story/884046/alison-launches-workforce-certified-platform-to-expand-access-to-career-ready-credentials-across-the-public-sector/" rel="noopener">GlobeNewswire release, December 9, 2026</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-08 -->
+<article class="panel cu-news-entry" data-section="academics" data-status="confirmed" data-date="2026-12-08" data-search="Missouri becomes the tenth Workforce Pell state The U.S. Department of Education approved Moberly Area Community College&#x27;s Phlebotomy Technician program for Workforce Pell, making Missouri the tenth state where eligible students can use Pell Grants for approved short-term workforce programs of 8–15 weeks. This is the policy to watch for anyone running short, job-tied courses: federal money is learning to follow credentials, not only degrees. U.S. Department of Education press release Confirmed — federal announcement December 8, 2026 academics">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-pell.jpg" alt="Students at computer desks in a community college classroom in Springfield, Missouri" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Patrick Needham, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Classroom_at_OTC-Springfield.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-08">December 8, 2026</time> · <b>Confirmed — federal announcement</b></p>
+<h3>Missouri becomes the tenth Workforce Pell state</h3>
+<p>The U.S. Department of Education approved Moberly Area Community College's Phlebotomy Technician program for Workforce Pell, making Missouri the tenth state where eligible students can use Pell Grants for approved short-term workforce programs of 8–15 weeks. This is the policy to watch for anyone running short, job-tied courses: federal money is learning to follow credentials, not only degrees.</p>
+<p class="cu-news-source">Source: <a href="https://www.ed.gov/about/news/press-release/us-department-of-education-approves-workforce-pell-grant-program-missouri" rel="noopener">U.S. Department of Education press release</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-12-07 -->
+<article class="panel cu-news-entry" data-section="academics" data-status="confirmed" data-date="2026-12-07" data-search="Semiconductor industry launches its own technician credentials The SEMI Foundation launched three workforce assessments through NOCTI: two $50 micro-credentials (cleanroom operations and safety; fab maintenance, tools, and metrology) and an Equipment Maintenance Technician certification whose $70 knowledge exam is open now, with a hands-on practical to follow. Industry-defined, priced for working people, aimed at a projected shortfall of 127,000–157,000 semiconductor workers through 2030 — this is what a serious credential looks like. SEMI Foundation via PR Newswire, December 7, 2026 Confirmed — industry announcement December 7, 2026 academics">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-semi-credentials.jpg" alt="Technician in a full cleanroom suit working with semiconductor equipment" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Aileen Devlin / Jefferson Lab, Public domain, via <a href="https://commons.wikimedia.org/wiki/File:Semiconductor_clean_room.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-12-07">December 7, 2026</time> · <b>Confirmed — industry announcement</b></p>
+<h3>Semiconductor industry launches its own technician credentials</h3>
+<p>The SEMI Foundation launched three workforce assessments through NOCTI: two $50 micro-credentials (cleanroom operations and safety; fab maintenance, tools, and metrology) and an Equipment Maintenance Technician certification whose $70 knowledge exam is open now, with a hands-on practical to follow. Industry-defined, priced for working people, aimed at a projected shortfall of 127,000–157,000 semiconductor workers through 2030 — this is what a serious credential looks like.</p>
+<p class="cu-news-source">Source: <a href="https://www.prnewswire.com/in/news-releases/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-us-workforce-readiness-302958520.html" rel="noopener">SEMI Foundation via PR Newswire, December 7, 2026</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-11-30 -->
+<article class="panel cu-news-entry" data-section="academics" data-status="confirmed" data-date="2026-11-30" data-search="Purdue puts $25 million behind SI fluency and critical thinking Lilly Endowment awarded Purdue $25 million over three years to weave critical thinking and responsible SI use into courses across its campuses, tied to a new SI competency requirement for incoming undergraduates, plus an Indiana SI workforce hub with stackable credentials. Note the order of operations: judgment first, tools second. That is the right way around, and it is how we teach here too. Purdue University, November 30, 2026 Confirmed — university announcement November 30, 2026 academics">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-si-fluency.jpg" alt="The Physics Building at Purdue University" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: Julian Herzog, CC BY 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Physics_Building_Purdue_University_2016_01.jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-11-30">November 30, 2026</time> · <b>Confirmed — university announcement</b></p>
+<h3>Purdue puts $25 million behind SI fluency and critical thinking</h3>
+<p>Lilly Endowment awarded Purdue $25 million over three years to weave critical thinking and responsible SI use into courses across its campuses, tied to a new SI competency requirement for incoming undergraduates, plus an Indiana SI workforce hub with stackable credentials. Note the order of operations: judgment first, tools second. That is the right way around, and it is how we teach here too.</p>
+<p class="cu-news-source">Source: <a href="https://engineering.purdue.edu/ai_initiatives/news-events" rel="noopener">Purdue University, November 30, 2026</a></p>
+</article>
+<!-- CU-NEWS-ENTRY 2026-11-30 -->
+<article class="panel cu-news-entry" data-section="academics" data-status="confirmed" data-date="2026-11-30" data-search="Alabama opens a career-technical center built for the trades The Heman Drummond Center of Innovation in Jasper, Alabama opened its doors to the community on November 30: a state-of-the-art career and technical education facility for Walker County students, spanning fields from welding and automotive to health sciences, with more than 900 students anticipated. Close to home and worth saluting — skilled hands are an education, not a consolation prize. Walker Area Community Foundation Confirmed — community announcement November 30, 2026 academics">
+<figure class="cu-news-fig"><img class="cu-news-thumb" src="news-art/news-career-center.jpg" alt="Welding students at work in a college trades shop" width="640" height="400" loading="lazy"><figcaption class="cu-news-credit">Photo: COD Newsroom, College of DuPage, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:College_of_DuPage_Student_Tackles_Large_Welding_Project_2015_1_(17147298089).jpg" rel="noopener">Wikimedia Commons</a></figcaption></figure>
+<p class="cu-news-meta"><time datetime="2026-11-30">November 30, 2026</time> · <b>Confirmed — community announcement</b></p>
+<h3>Alabama opens a career-technical center built for the trades</h3>
+<p>The Heman Drummond Center of Innovation in Jasper, Alabama opened its doors to the community on November 30: a state-of-the-art career and technical education facility for Walker County students, spanning fields from welding and automotive to health sciences, with more than 900 students anticipated. Close to home and worth saluting — skilled hands are an education, not a consolation prize.</p>
+<p class="cu-news-source">Source: <a href="https://www.linkedin.com/posts/walker-area-community-foundation_this-week-on-walker-wednesday-were-once-activity-7528811760523341824-HgcD" rel="noopener">Walker Area Community Foundation</a></p>
+</article>
+
+<h2>How we <span>choose</span></h2>
+<p>Primary sources first — the company, university, agency, or journal that actually did the thing — and reputable reporting second. If a number is a forecast, we call it a forecast. If a deal is signed but not closed, we say so. If we cannot verify it, it does not go on this page. That is the same rule the whole shop runs on.</p>
+
+<h2>Sources we <span>watch</span></h2>
+<p>CU News is built from primary announcements and reputable reporting. These are the outlets and institutions on our daily watch list — the full roster, with notes on what each is good for, is kept with the page's update procedure. If a story cannot be traced to a source like these, it does not run here.</p>
+<div class="panel">
+<p><b>Computers</b></p>
+<ul class="cu-news-sources">
+<li><a href="https://arstechnica.com" rel="noopener">Ars Technica</a></li>
+<li><a href="https://www.theverge.com" rel="noopener">The Verge</a></li>
+<li><a href="https://www.tomshardware.com" rel="noopener">Tom's Hardware</a></li>
+<li><a href="https://spectrum.ieee.org" rel="noopener">IEEE Spectrum</a></li>
+<li><a href="https://www.technologyreview.com" rel="noopener">MIT Technology Review</a></li>
+<li><a href="https://www.anandtech.com" rel="noopener">AnandTech</a></li>
+<li><a href="https://www.theregister.com" rel="noopener">The Register</a></li>
+<li><a href="https://semiengineering.com" rel="noopener">Semiconductor Engineering</a></li>
+<li><a href="https://www.wsts.org" rel="noopener">WSTS</a></li>
+<li><a href="https://www.semi.org" rel="noopener">SEMI</a></li>
+<li><a href="https://www.semiconductors.org" rel="noopener">Semiconductor Industry Association</a></li>
+<li><a href="https://newsroom.intel.com" rel="noopener">Intel Newsroom</a></li>
+<li><a href="https://www.amd.com/en/newsroom.html" rel="noopener">AMD Newsroom</a></li>
+<li><a href="https://nvidianews.nvidia.com" rel="noopener">NVIDIA Newsroom</a></li>
+<li><a href="https://pr.tsmc.com" rel="noopener">TSMC Press Releases</a></li>
+<li><a href="https://news.samsung.com" rel="noopener">Samsung Newsroom</a></li>
+</ul>
+<p><b>Academics</b></p>
+<ul class="cu-news-sources">
+<li><a href="https://www.insidehighered.com" rel="noopener">Inside Higher Ed</a></li>
+<li><a href="https://www.chronicle.com" rel="noopener">The Chronicle of Higher Education</a></li>
+<li><a href="https://www.ed.gov" rel="noopener">U.S. Department of Education</a></li>
+<li><a href="https://www.dol.gov" rel="noopener">U.S. Department of Labor</a></li>
+<li><a href="https://www.comptia.org" rel="noopener">CompTIA</a></li>
+<li><a href="https://credentialengine.org" rel="noopener">Credential Engine</a></li>
+<li><a href="https://www.luminafoundation.org" rel="noopener">Lumina Foundation</a></li>
+<li><a href="https://ccdaily.com" rel="noopener">Community College Daily</a></li>
+<li><a href="https://www.wallacestate.edu" rel="noopener">Wallace State Community College</a></li>
+<li><a href="https://www.accs.edu" rel="noopener">Alabama Community College System</a></li>
+<li><a href="https://www.nocti.org" rel="noopener">NOCTI</a></li>
+<li><a href="https://www.credentialingexcellence.org" rel="noopener">Institute for Credentialing Excellence</a></li>
+</ul>
+<p><b>Science</b></p>
+<ul class="cu-news-sources">
+<li><a href="https://www.nature.com" rel="noopener">Nature</a></li>
+<li><a href="https://www.science.org" rel="noopener">Science / Science Advances</a></li>
+<li><a href="https://www.eurekalert.org" rel="noopener">EurekAlert! (AAAS)</a></li>
+<li><a href="https://phys.org" rel="noopener">Phys.org</a></li>
+<li><a href="https://www.nsf.gov" rel="noopener">National Science Foundation</a></li>
+<li><a href="https://arxiv.org" rel="noopener">arXiv (preprints — labeled as such)</a></li>
+</ul>
+</div>
+<p><a class="btn-gold" href="newsletter.html">Get the month's best by email — The Bench Letter</a> <a class="cu-chip-link" href="hardware.html">Read the Blog</a></p>
+</section></main>
+<footer><div class="wrap"><a href="index.html" aria-label="Computers Unlimited home"><img src="build-photos/cu-logo.jpg" alt="Computers Unlimited" style="height:1.6em;width:auto;vertical-align:-0.35em;border-radius:4px"></a> • Made in U.S.A. • <a href="tech-support.html">Tech Support</a> • <a href="newsletter.html">Newsletter</a> • <a href="compare.html">Compare</a> • <a href="warranty.html">Warranty</a> • <a href="accessibility.html">Accessibility</a> • <a href="latest.html">CU News</a><br>Every PC burn-in tested 72 hours • Private SI included on every build</div></footer><script>document.querySelector('.nav-toggle').addEventListener('click',function(){var m=document.getElementById('navMenu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open?'true':'false');});</script><script id="cu-flow-background-script">
+(function(){
+  var canvas=document.getElementById('cu-flow-bg');
+  if(!canvas||!canvas.getContext)return;
+  var ctx=canvas.getContext('2d');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W=0,H=0,DPR=1,streams=[],nodes=[],last=0,running=true;
+  var glyphs=['01','10','1010','0101','0xC6','0xFF','CPU','GPU','RAM','NVMe','PCIe','USB','LAN','SI','CU','72H','OK','SYS','BOOT','CORE','CACHE','BUS','I/O','NET','DATA','SYNC','VOLT','{ }','</>','=>','::','++','--'];
+  function rand(a,b){return a+Math.random()*(b-a)}
+  function build(){
+    DPR=Math.min(window.devicePixelRatio||1,1.5);
+    W=window.innerWidth;H=window.innerHeight;
+    canvas.width=Math.floor(W*DPR);canvas.height=Math.floor(H*DPR);
+    ctx.setTransform(DPR,0,0,DPR,0,0);
+    var count=Math.max(9,Math.min(17,Math.floor(W/96)));
+    streams=[];
+    for(var i=0;i<count;i++){
+      streams.push({
+        y:(i+rand(-.35,.35))/(count-1)*H,
+        amp:rand(48,125),len:rand(460,940),speed:rand(.0005,.002)*(Math.random()<.18?-1:1),
+        phase:rand(0,Math.PI*2),width:rand(2,4.2),
+        color:Math.random()<.72?'198,255,0':'0,229,255',
+        alpha:rand(.17,.36),packets:[rand(0,1),rand(0,1),rand(0,1)],
+        label:glyphs[Math.floor(Math.random()*glyphs.length)],labelAt:rand(.04,.96),label2:glyphs[Math.floor(Math.random()*glyphs.length)],label2At:rand(.04,.96),label3:glyphs[Math.floor(Math.random()*glyphs.length)],label3At:rand(.04,.96),label4:glyphs[Math.floor(Math.random()*glyphs.length)],label4At:rand(.04,.96)
+      });
+    }
+    nodes=[];
+    var nodeCount=Math.max(45,Math.min(110,Math.floor(W*H/18000)));
+    for(var j=0;j<nodeCount;j++)nodes.push({x:Math.random()*W,y:Math.random()*H,r:rand(.7,2.1),phase:rand(0,Math.PI*2),speed:rand(.08,.3),color:Math.random()<.75?'198,255,0':'0,229,255'});
+  }
+  function yAt(st,x,t){
+    return st.y+Math.sin(x/st.len*Math.PI*2+st.phase+t*st.speed)*st.amp
+      +Math.sin(x/(st.len*.37)-st.phase*.7+t*st.speed*1.7)*st.amp*.22;
+  }
+  function draw(t){
+    ctx.clearRect(0,0,W,H);
+    ctx.fillStyle='#16202A';ctx.fillRect(0,0,W,H);
+    var glow=ctx.createRadialGradient(W*.5,-H*.15,0,W*.5,-H*.15,Math.max(W,H)*.85);
+    glow.addColorStop(0,'rgba(198,255,0,.18)');glow.addColorStop(.48,'rgba(0,229,255,.08)');glow.addColorStop(1,'rgba(22,32,42,0)');
+    ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
+    ctx.lineWidth=1;
+    for(var gx=28;gx<W;gx+=56){ctx.strokeStyle='rgba(180,205,220,.07)';ctx.beginPath();ctx.moveTo(gx,0);ctx.lineTo(gx,H);ctx.stroke()}
+    for(var gy=28;gy<H;gy+=56){ctx.strokeStyle='rgba(180,205,220,.055)';ctx.beginPath();ctx.moveTo(0,gy);ctx.lineTo(W,gy);ctx.stroke()}
+    streams.forEach(function(st){
+      ctx.beginPath();
+      for(var x=-30;x<=W+30;x+=18){var y=yAt(st,x,t);if(x===-30)ctx.moveTo(x,y);else ctx.lineTo(x,y)}
+      ctx.strokeStyle='rgba('+st.color+','+st.alpha+')';ctx.lineWidth=st.width;ctx.stroke();
+      st.packets.forEach(function(p,idx){
+        var travel=(p+t*.0000015*Math.abs(st.speed)*60*(st.speed<0?-1:1))%1;if(travel<0)travel+=1;
+        var px=travel*(W+80)-40,py=yAt(st,px,t);
+        ctx.beginPath();ctx.arc(px,py,idx===0?2.3:1.5,0,Math.PI*2);
+        ctx.fillStyle='rgba('+st.color+','+(st.alpha*2.4)+')';ctx.fill();
+        ctx.beginPath();ctx.moveTo(px-26*(st.speed<0?-1:1),yAt(st,px-26*(st.speed<0?-1:1),t));ctx.lineTo(px,py);
+        ctx.strokeStyle='rgba('+st.color+','+(st.alpha*1.25)+')';ctx.lineWidth=1;ctx.stroke();
+      });
+      if(st.label){
+        var lx=st.labelAt*W,ly=yAt(st,lx,t)-7;
+        ctx.font='700 12px "JetBrains Mono",monospace';ctx.fillStyle='rgba('+st.color+','+Math.min(.72,st.alpha*1.9)+')';ctx.fillText(st.label,lx,ly);var lx2=st.label2At*W,ly2=yAt(st,lx2,t)+16;ctx.fillText(st.label2,lx2,ly2);var lx3=st.label3At*W,ly3=yAt(st,lx3,t)-7;ctx.fillText(st.label3,lx3,ly3);var lx4=st.label4At*W,ly4=yAt(st,lx4,t)+16;ctx.fillText(st.label4,lx4,ly4);
+      }
+    });
+    nodes.forEach(function(n){
+      var pulse=.35+.65*(.5+.5*Math.sin(t*.001*n.speed+n.phase));
+      ctx.beginPath();ctx.arc(n.x,n.y,n.r,0,Math.PI*2);
+      ctx.fillStyle='rgba('+n.color+','+(.09+.18*pulse)+')';ctx.fill();
+    });
+  }
+  function frame(t){
+    if(!running)return;
+    if(t-last>33){draw(t);last=t}
+    if(!reduce)requestAnimationFrame(frame);
+  }
+  build();draw(0);
+  if(!reduce)requestAnimationFrame(frame);
+  var resizeTimer;
+  window.addEventListener('resize',function(){clearTimeout(resizeTimer);resizeTimer=setTimeout(function(){build();draw(performance.now())},120)});
+  document.addEventListener('visibilitychange',function(){
+    running=!document.hidden;
+    if(running&&!reduce)requestAnimationFrame(frame);
+  });
+})();
+</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky SI</button>
+<div class="console-drawer" id="consoleDrawer" aria-hidden="true">
+  <div class="console-head"><span>⚡ SPARKY — SHOP ASSISTANT</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
+  <div class="console-out" id="consoleOut" aria-live="polite"></div>
+  <div class="console-chips" id="consoleChips"></div>
+  <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Say hello…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
+  <div class="console-foot"><a href="sparky.html">Open the full Sparky chat →</a><br><span>Shop questions are answered on this page — anything else goes to a free SI service.</span></div>
+</div>
+<script>
+/* ------- 72-hour test plan slider (test plan, not results) ------- */
+(function(){
+  var s=document.getElementById('planSlider'); if(!s) return;
+  var phases=[
+    {to:12, title:'Hr 00\u201312 — MemTest86 & thermal paste curing', text:'Memory tested cell by cell while the thermal paste cures under load. Weak RAM shows itself here.'},
+    {to:36, title:'Hr 12\u201336 — Prime95 + FurMark thermal soak', text:'CPU and graphics card hammered at 100% at the same time for a full day — thermals, fans and boost clocks verified.'},
+    {to:60, title:'Hr 36\u201360 — Local LLM endurance loop', text:'The on-board SI runs token generation for hours on end, testing sustained VRAM and RAM stability.'},
+    {to:72, title:'Hr 60\u201372 — Acoustic tuning & final sign-off', text:'Fan curves flattened, noise checked, and the final Made in the U.S.A. bench sign-off before boxing.'}
+  ];
+  function show(){
+    var h=Number(s.value), ph=phases[0];
+    for(var i=0;i<phases.length;i++){if(h<=phases[i].to){ph=phases[i];break;} ph=phases[i];}
+    document.getElementById('planHour').textContent='HOUR '+String(h).padStart(2,'0')+' / 72';
+    document.getElementById('planPhase').innerHTML='<b>'+ph.title+'</b><p>'+ph.text+'</p>';
+    document.getElementById('planBar').style.width=(h/72*100).toFixed(1)+'%';
+  }
+  s.addEventListener('input',show); show();
+})();
+</script>
+<script>
+/* ------- Sparky drawer: Ask Sparky SI, the little box (same brain as sparky.html) ------- */
+(function(){
+  var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
+      out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
+      chipsBox=document.getElementById('consoleChips');
+  if(!fab||!dr) return;
+  var state={name:null};
+
+  var SPECS='THE SPARK — Intel Core Ultra 5 245 · 16GB DDR5 · NVMe SSD\nTHE FLAME — AMD Ryzen 7 9850X3D · NVIDIA RTX 5070 · 16GB DDR5\nTHE FURNACE — Intel Core Ultra 7 270K Plus · NVIDIA RTX 5070 Ti · 32GB DDR5\nAll three: 72-hour burn-in, private local SI, clean Windows 11.';
+
+  var CHIPS=['What happened with TSMC?','Search the CU News archive','Help me research a news topic','What is confirmed vs forecast on CU News?','What courses does CU Academy offer?'];
+
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function has(s){return function(w){return s.indexOf(w)!==-1;};}
+  function any(s,words){for(var i=0;i<words.length;i++){if(s.indexOf(words[i])!==-1)return true;}return false;}
+  /* Per-course answers for all 77 CU Academy courses (generated Dec 13, 2026 from
+     courses-config.json + the PC Hardware Foundations flagship). [title, track, price, hours, blurb, hub] */
+  var COURSES=[
+    ["Build Your First PC","Hardware","44.99","60–90 hours","Plan, assemble, configure, verify, and document a complete computer.","https://agonzalez999.github.io/computers-unlimited-academy/build-your-first-pc.html"],
+    ["Computer Architecture: Processors, Graphics, Memory, and Storage","Hardware","54.99","100–140 hours","Processors, graphics, memory, storage, bottlenecks, and system design.","https://agonzalez999.github.io/computers-unlimited-academy/computer-architecture.html"],
+    ["PC Diagnostics, Repair, and the 72-Hour Burn-In","Hardware","59.99","80–110 hours","Structured diagnosis, reliability testing, and evidence-based repair.","https://agonzalez999.github.io/computers-unlimited-academy/pc-diagnostics-repair-burn-in.html"],
+    ["Windows 11 Administration and Troubleshooting","Software","49.99","80–110 hours","Installation, drivers, updates, recovery, security, and support.","https://agonzalez999.github.io/computers-unlimited-academy/windows-11-administration.html"],
+    ["Local SI and Private Computing","Software","54.99","70–100 hours","Run useful SI on your own machine without surrendering your data.","https://agonzalez999.github.io/computers-unlimited-academy/local-ai-private-computing.html"],
+    ["Synthetic Intelligence (SI) Foundations: Models, Tokens, Agents, and Limits","Software","59.99","100–140 hours","Models, tokens, agents, training, inference, limits, and unresolved questions.","https://agonzalez999.github.io/computers-unlimited-academy/artificial-intelligence-foundations.html"],
+    ["Home and Small-Office Networking","Hardware","54.99","80–110 hours","Routers, switches, Wi-Fi, addressing, security, and troubleshooting.","https://agonzalez999.github.io/computers-unlimited-academy/home-small-office-networking.html"],
+    ["Cybersecurity and Privacy for Everyday Computing","Software","54.99","80–110 hours","Threats, passwords, updates, backups, scams, and practical defense.","https://agonzalez999.github.io/computers-unlimited-academy/cybersecurity-privacy-everyday-computing.html"],
+    ["Linux Foundations for PC Owners","Software","49.99","80–110 hours","Files, permissions, packages, shell skills, and desktop administration.","https://agonzalez999.github.io/computers-unlimited-academy/linux-foundations-pc-owners.html"],
+    ["Performance, Cooling, and Reliability Engineering","Hardware","59.99","90–120 hours","Heat, power, stability, measurement, and long-lived systems.","https://agonzalez999.github.io/computers-unlimited-academy/performance-cooling-reliability-engineering.html"],
+    ["The History and Philosophy of Computing","Foundations & Theory","34.99","90–120 hours","From vacuum tubes to SI: machines, minds, evidence, and responsibility.","https://agonzalez999.github.io/computers-unlimited-academy/history-philosophy-computing.html"],
+    ["Introduction to Computer Science","Foundations & Theory","39.99","90–120 hours","Computation, abstraction, algorithms, programming, and data — the Computer Science foundation.","https://agonzalez999.github.io/computers-unlimited-academy/introduction-to-computer-science.html"],
+    ["Data Structures and Algorithms","Foundations & Theory","49.99","100–140 hours","Arrays to graphs: choosing structures and proving algorithms fast enough.","https://agonzalez999.github.io/computers-unlimited-academy/data-structures-and-algorithms.html"],
+    ["Discrete Mathematics for Computing","Foundations & Theory","39.99","90–120 hours","Logic, proof, counting, graphs, and number theory — mathematics for computing.","https://agonzalez999.github.io/computers-unlimited-academy/discrete-mathematics-for-computing.html"],
+    ["Operating Systems","Software","49.99","100–140 hours","Processes, memory, scheduling, file systems, and the kernel that runs the machine.","https://agonzalez999.github.io/computers-unlimited-academy/operating-systems.html"],
+    ["Database Systems","Software","44.99","90–120 hours","Relational design, SQL, transactions, indexing, and data that stays trustworthy.","https://agonzalez999.github.io/computers-unlimited-academy/database-systems.html"],
+    ["Computer Networks","Hardware","49.99","100–140 hours","Protocols, routing, transport, DNS, and security — how networks actually work.","https://agonzalez999.github.io/computers-unlimited-academy/computer-networks.html"],
+    ["Theory of Computation","Foundations & Theory","44.99","100–140 hours","Automata, Turing machines, decidability, and complexity — the limits of computation.","https://agonzalez999.github.io/computers-unlimited-academy/theory-of-computation.html"],
+    ["Software Engineering","Software","44.99","90–120 hours","Requirements, design, testing, delivery, and maintaining software people rely on.","https://agonzalez999.github.io/computers-unlimited-academy/software-engineering.html"],
+    ["Python Programming","Software","44.99","90–120 hours","From first script to tested, packaged Python programs.","https://agonzalez999.github.io/computers-unlimited-academy/python-programming.html"],
+    ["C++ Programming","Software","49.99","100–140 hours","Modern C++: ownership, templates, the STL, and performance with discipline.","https://agonzalez999.github.io/computers-unlimited-academy/cpp-programming.html"],
+    ["Java Programming","Software","49.99","100–140 hours","The JVM, object design, collections, concurrency, and modern Java.","https://agonzalez999.github.io/computers-unlimited-academy/java-programming.html"],
+    ["Visual Basic Programming","Software","39.99","80–110 hours","Classic VB, VBA, and VB.NET — forms, events, data, and legacy judgment.","https://agonzalez999.github.io/computers-unlimited-academy/visual-basic-programming.html"],
+    ["Swift and iOS App Development","Software","49.99","100–140 hours","Swift, SwiftUI, state, persistence, and honest app design.","https://agonzalez999.github.io/computers-unlimited-academy/swift-ios-app-development.html"],
+    ["Android App Development","Software","49.99","100–140 hours","Kotlin, Compose, lifecycle, persistence, and privacy-respecting Android apps.","https://agonzalez999.github.io/computers-unlimited-academy/android-app-development.html"],
+    ["Web Development","Software","44.99","90–120 hours","HTML, CSS, JavaScript, accessibility, security, and the open web platform.","https://agonzalez999.github.io/computers-unlimited-academy/web-development.html"],
+    ["Office Applications and Productivity","Software","34.99","60–90 hours","Documents, spreadsheets, presentations, and office systems that stay organized.","https://agonzalez999.github.io/computers-unlimited-academy/office-applications-productivity.html"],
+    ["Cloud Computing","Software","49.99","90–120 hours","Cloud models, reliability, security, cost, and knowing when not to use it.","https://agonzalez999.github.io/computers-unlimited-academy/cloud-computing.html"],
+    ["Virtualization and Enterprise Infrastructure","Software","49.99","90–120 hours","Hypervisors, clusters, storage, networking, and enterprise failure modes.","https://agonzalez999.github.io/computers-unlimited-academy/virtualization-enterprise-infrastructure.html"],
+    ["Server Administration","Software","49.99","100–140 hours","Windows and Linux servers: identity, services, backup, security, recovery.","https://agonzalez999.github.io/computers-unlimited-academy/server-administration.html"],
+    ["Enterprise Networking with Cisco Technologies","Hardware","49.99","100–140 hours","Switching, routing, VLANs, ACLs, VPNs, and enterprise network design.","https://agonzalez999.github.io/computers-unlimited-academy/enterprise-networking-cisco-technologies.html"],
+    ["Data Analytics","Software","49.99","100–140 hours","Questions, statistics, cleaning, visualization, and evidence without self-deception.","https://agonzalez999.github.io/computers-unlimited-academy/data-analytics.html"],
+    ["Electronics and Circuit Fundamentals","Hardware","49.99","80–110 hours","Voltage, current, components, schematics, and measurement — the electrical foundation under every computer.","https://agonzalez999.github.io/computers-unlimited-academy/electronics-circuit-fundamentals.html"],
+    ["Embedded Systems and the Internet of Things","Hardware","54.99","90–120 hours","Microcontrollers, sensors, firmware, wireless links, and devices that compute in the physical world.","https://agonzalez999.github.io/computers-unlimited-academy/embedded-systems-iot.html"],
+    ["Game Development","Software","49.99","90–120 hours","Game loops, rendering, physics, design, playtesting, and shipping a playable game.","https://agonzalez999.github.io/computers-unlimited-academy/game-development.html"],
+    ["Digital Forensics and Incident Response","Software","54.99","90–120 hours","Evidence, timelines, containment, and recovery — investigating incidents without destroying the truth.","https://agonzalez999.github.io/computers-unlimited-academy/digital-forensics-incident-response.html"],
+    ["Applied Generative SI and SI Agents","Software","59.99","90–120 hours","Prompting, retrieval, tool use, agents, evaluation, and honest limits for building with large language models.","https://agonzalez999.github.io/computers-unlimited-academy/applied-generative-ai-agents.html"],
+    ["Machine Learning","Software","59.99","100–140 hours","Models that learn from data: training, validation, metrics, and knowing when not to trust them.","https://agonzalez999.github.io/computers-unlimited-academy/machine-learning.html"],
+    ["Ethical Hacking and Penetration Testing","Software","54.99","90–120 hours","Authorized security testing: scope, method, evidence, reporting, and remediation within strict legal boundaries.","https://agonzalez999.github.io/computers-unlimited-academy/ethical-hacking-penetration-testing.html"],
+    ["DevOps and Automation","Software","54.99","90–120 hours","Pipelines, containers, infrastructure as code, observability, and reliable delivery.","https://agonzalez999.github.io/computers-unlimited-academy/devops-automation.html"],
+    ["Data Engineering and Business Intelligence","Software","54.99","90–120 hours","Pipelines, warehouses, data quality, semantic metrics, and dashboards a business can trust.","https://agonzalez999.github.io/computers-unlimited-academy/data-engineering-business-intelligence.html"],
+    ["Quantum Computing","Foundations & Theory","49.99","90–120 hours","Qubits, entanglement, quantum algorithms, error correction, and honest limits without the hype.","https://agonzalez999.github.io/computers-unlimited-academy/quantum-computing.html"],
+    ["Linear Algebra for Computing","Foundations & Theory","39.99","80–110 hours","Vectors, matrices, transformations, and eigenvalues — the mathematics graphics, data, and SI run on.","https://agonzalez999.github.io/computers-unlimited-academy/linear-algebra-computing.html"],
+    ["Probability and Statistics for Computing","Foundations & Theory","44.99","90–120 hours","Chance, distributions, estimation, and inference — reasoning honestly under uncertainty.","https://agonzalez999.github.io/computers-unlimited-academy/probability-statistics-computing.html"],
+    ["Information Theory","Foundations & Theory","44.99","90–120 hours","Entropy, compression, channel capacity, and error correction — Shannon’s science of information itself.","https://agonzalez999.github.io/computers-unlimited-academy/information-theory.html"],
+    ["Cryptography and Number Theory","Foundations & Theory","49.99","90–120 hours","Primes, modular arithmetic, ciphers, hashes, signatures, and the mathematics of keeping secrets.","https://agonzalez999.github.io/computers-unlimited-academy/cryptography-number-theory.html"],
+    ["Health Information Systems and Electronic Health Records","Health Computing","59.99","180–240 hours","EHR architecture, interoperability standards, terminologies, and the systems behind the modern chart.","https://agonzalez999.github.io/computers-unlimited-academy/health-information-systems-electronic-health-records.html"],
+    ["Healthcare Cybersecurity and HIPAA Privacy","Health Computing","59.99","180–240 hours","HIPAA privacy and security rules, safeguards, risk analysis, and defending patient data.","https://agonzalez999.github.io/computers-unlimited-academy/healthcare-cybersecurity-hipaa-privacy.html"],
+    ["Synthetic Intelligence (SI) in Healthcare","Health Computing","59.99","180–240 hours","How medical SI is built, validated, regulated, and judged — capability and limits together.","https://agonzalez999.github.io/computers-unlimited-academy/ai-in-healthcare.html"],
+    ["Medical Data Analytics","Health Computing","54.99","180–240 hours","Quality measures, cohorts, dashboards, and honest statistics for health data.","https://agonzalez999.github.io/computers-unlimited-academy/medical-data-analytics.html"],
+    ["Telehealth and Remote Patient Monitoring Technology","Health Computing","54.99","180–240 hours","Virtual-care platforms, sensors, connectivity, and evaluating remote monitoring systems.","https://agonzalez999.github.io/computers-unlimited-academy/telehealth-remote-patient-monitoring-technology.html"],
+    ["Computer Skills for Nursing Students","Health Computing","44.99","160–220 hours","Documents, spreadsheets, research databases, EHR readiness, and digital professionalism.","https://agonzalez999.github.io/computers-unlimited-academy/computer-skills-for-nursing-students.html"],
+    ["SI Tools for the Office","SI at Work","49.99","120–170 hours","Copilot, ChatGPT, and Claude for documents, email, meetings, and presentations — with verification and privacy discipline.","https://agonzalez999.github.io/computers-unlimited-academy/si-tools-for-the-office.html"],
+    ["Prompt Engineering for Professionals","SI at Work","44.99","100–150 hours","Structured prompting, evaluation, and prompt libraries that make SI output dependable at work.","https://agonzalez999.github.io/computers-unlimited-academy/prompt-engineering-for-professionals.html"],
+    ["SI Agents & Automation","SI at Work","59.99","160–220 hours","Agents, tool use, MCP, workflow automation, guardrails, and human-in-the-loop design.","https://agonzalez999.github.io/computers-unlimited-academy/si-agents-and-automation.html"],
+    ["SI for Small Business","SI at Work","49.99","120–170 hours","Marketing, customer messages, quotes, and bookkeeping help for the one-person shop.","https://agonzalez999.github.io/computers-unlimited-academy/si-for-small-business.html"],
+    ["Data Analytics with Excel & Power BI","SI at Work","54.99","140–200 hours","Cleaning data, pivot tables, dashboards, and charts that tell the truth.","https://agonzalez999.github.io/computers-unlimited-academy/data-analytics-excel-power-bi.html"],
+    ["Digital Marketing & SEO with SI","SI at Work","44.99","100–150 hours","Search, content, social, and measurement — honest marketing with SI assistance.","https://agonzalez999.github.io/computers-unlimited-academy/digital-marketing-seo-with-si.html"],
+    ["Robotics Foundations","Robotics & Drones","59.99","160–220 hours","How robots sense, decide, and move: kinematics, control, programming, and safety.","https://agonzalez999.github.io/computers-unlimited-academy/robotics-foundations.html"],
+    ["Arduino & Microcontrollers in Practice","Robotics & Drones","49.99","120–170 hours","GPIO, sensors, motors, and prototyping real microcontroller projects safely.","https://agonzalez999.github.io/computers-unlimited-academy/arduino-microcontrollers-in-practice.html"],
+    ["Raspberry Pi & Single-Board Computing","Robotics & Drones","49.99","120–170 hours","Linux, GPIO, cameras, and home servers on single-board computers.","https://agonzalez999.github.io/computers-unlimited-academy/raspberry-pi-single-board-computing.html"],
+    ["Drone Technology & Operations","Robotics & Drones","54.99","140–200 hours","Drone systems, flight operations, airspace, and FAA Part 107 rules overview.","https://agonzalez999.github.io/computers-unlimited-academy/drone-technology-and-operations.html"],
+    ["Sensors, Motors & Control Systems","Robotics & Drones","54.99","140–200 hours","Sensing, actuation, PID control, calibration, and feedback that works.","https://agonzalez999.github.io/computers-unlimited-academy/sensors-motors-control-systems.html"],
+    ["Computer Vision for Robotics","Robotics & Drones","59.99","160–220 hours","Cameras, detection, tracking, depth, and visual guidance for machines.","https://agonzalez999.github.io/computers-unlimited-academy/computer-vision-for-robotics.html"],
+    ["Professional Typing & Keyboarding Mastery","Data Entry & Office Careers","34.99","80–120 hours","Touch typing speed, accuracy, ergonomics, and workplace keyboarding.","https://agonzalez999.github.io/computers-unlimited-academy/professional-typing-keyboarding-mastery.html"],
+    ["Data Entry Fundamentals","Data Entry & Office Careers","39.99","80–120 hours","Accurate, verified data entry workflows, quality control, and privacy.","https://agonzalez999.github.io/computers-unlimited-academy/data-entry-fundamentals.html"],
+    ["Spreadsheet Careers: Excel for the Workplace","Data Entry & Office Careers","44.99","100–150 hours","Workplace Excel: formulas, tables, pivots, templates, and reports.","https://agonzalez999.github.io/computers-unlimited-academy/spreadsheet-careers-excel-workplace.html"],
+    ["Office Administration & Document Management","Data Entry & Office Careers","44.99","100–150 hours","Office systems, document lifecycle, retention, and professional correspondence.","https://agonzalez999.github.io/computers-unlimited-academy/office-administration-document-management.html"],
+    ["Customer Service & Call Center Skills","Data Entry & Office Careers","39.99","80–120 hours","Phone, chat, and email service, CRM systems, and calm de-escalation.","https://agonzalez999.github.io/computers-unlimited-academy/customer-service-call-center-skills.html"],
+    ["Remote Work & Virtual Assistant Careers","Data Entry & Office Careers","44.99","100–150 hours","Remote systems, virtual assistant services, clients, and scam-proof practice.","https://agonzalez999.github.io/computers-unlimited-academy/remote-work-virtual-assistant-careers.html"],
+    ["Teaching with Computers: Foundations","Education Technology","49.99","120–170 hours","Learning science, technology integration, and digital citizenship for teachers.","https://agonzalez999.github.io/computers-unlimited-academy/teaching-with-computers-foundations.html"],
+    ["Classroom Technology & Learning Platforms (LMS)","Education Technology","49.99","120–170 hours","Learning platforms, gradebooks, discussions, analytics, and support.","https://agonzalez999.github.io/computers-unlimited-academy/classroom-technology-learning-platforms.html"],
+    ["Creating Digital Lessons & Multimedia","Education Technology","49.99","120–170 hours","Video, audio, graphics, and interactive lessons with accessible design.","https://agonzalez999.github.io/computers-unlimited-academy/creating-digital-lessons-multimedia.html"],
+    ["Online & Hybrid Teaching Skills","Education Technology","49.99","120–170 hours","Presence, engagement, assessment integrity, and feedback online.","https://agonzalez999.github.io/computers-unlimited-academy/online-hybrid-teaching-skills.html"],
+    ["SI Tools for Teachers","Education Technology","49.99","120–170 hours","SI for planning, differentiation, and feedback — with integrity and privacy.","https://agonzalez999.github.io/computers-unlimited-academy/si-tools-for-teachers.html"],
+    ["Accessibility & Inclusive Technology in Education","Education Technology","44.99","100–150 hours","Universal design, assistive technology, and accessible learning materials.","https://agonzalez999.github.io/computers-unlimited-academy/accessibility-inclusive-technology-education.html"],
+    ["PC Hardware Foundations","Hardware","59.99","90–120 hours","Processors, motherboards, RAM, storage, GPUs, power, cooling, assembly, burn-in, and troubleshooting — 24 modules and 96 lessons with labs, quizzes, a 40-question final, capstone, and thesis.","pc-hardware-foundations.html"]
+  ];
+  function normCourse(t){return ' '+String(t).toLowerCase().replace(/c\+\+/g,'cplusplus').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim()+' ';}
+  /* Match a named course by normalized title phrase (longest title wins, so
+     "Data Analytics with Excel & Power BI" beats "Data Analytics"); a single
+     generic word never matches. Runs after Student Services / Academy merch
+     and before the broad Academy rule, preserving keyword precedence. */
+  function courseReply(c){
+    var q=normCourse(c),best=null,bestLen=0;
+    for(var i=0;i<COURSES.length;i++){
+      var t=COURSES[i][0];
+      var alias=t.replace(/Synthetic Intelligence \(SI\)/g,'SI').replace(/^Accessibility & /,'');
+      var cands=[t,t.split(':')[0],t.replace(/\([^)]*\)/g,'').split(':')[0],alias,alias.split(':')[0],alias.replace(/\([^)]*\)/g,'').split(':')[0]];
+      for(var j=0;j<cands.length;j++){
+        var n=normCourse(cands[j]).trim();
+        if(n.split(' ').length<2||n.length<8)continue;
+        if(q.indexOf(' '+n+' ')!==-1&&n.length>bestLen){best=COURSES[i];bestLen=n.length;}
+      }
+    }
+    if(!best)return null;
+    return '<b>'+esc(best[0])+'</b> \u2014 CU Academy, <b>'+esc(best[1])+'</b> track. <b>$'+esc(best[2])+'</b>'+(best[3]?' \u00b7 about <b>'+esc(best[3])+'</b>':'')+'. '+esc(best[4])+' See the <a href="'+esc(best[5])+'">course hub</a>. To enroll, payment is <b>PayPal only</b> \u2014 put the exact course name, your full name, and your login email in the PayPal note; after payment is verified your private link and login code are emailed only from cuacademy@atomicmail.io, with <b>12 months</b> of access. Enrollment is final and tuition non-refundable, so read <a href="before-you-enroll.html">Before You Enroll</a> first.';
+  }
+
+  /* Pure answer engine: input string -> HTML reply (or a command object). */
+  function sparkyReply(raw){
+    var s=(raw||'').trim();
+    var c=s.toLowerCase();
+    if(!c) return null;
+    if(c==='clear') return {cmd:'clear'};
+    if(any(c,['synthetic intelligence','why si','what is si','si mean','why synthetic','not artificial','artificial implies']))
+      return '<b>Synthetic Intelligence.</b> Artificial implies imitation. Synthetic denotes genuine intelligence, deliberately engineered. Computers Unlimited builds for Synthetic Intelligence: the technology the world calls AI. <a href="ai.html">Read the manifesto</a>.';
+    if(c==='home') return 'You are home \u2014 computersunlimited.neocities.org. Say "clear" to wipe the chat.';
+    if(c==='help'||c==='topics'||c==='what can you do')
+      return 'Here is what I know best: <b>tiers &amp; specs</b> · <b>1440p / 4K gaming</b> · <b>AMD vs Intel</b> · <b>RAM</b> · <b>cooling</b> · <b>the 72-hour burn-in</b> · <b>paying &amp; shipping</b> · <b>upgrades</b> · <b>books</b>. Or just type what is on your mind — I read whole sentences, not just commands.';
+    if(any(c,['listen button','listen to the course','listen to lessons','audio lessons','audiobook','read the course','read lessons aloud','hear the lessons','course audio']))
+      return 'Yes — every CU Academy lesson, final examination, and capstone page has a <b>Listen</b> button that reads the unlocked lesson aloud in your own browser voice, with <b>pause, resume, stop, and adjustable speed</b>, so learning fits the way you study best. See the <a href="courses.html">CU Academy courses page</a>.';
+    if(any(c,['academy library','library','bibliography','bibliographies','reading list','textbooks','textbook','books cited','books are cited','cited books','what books','course books','cited works']))
+      return 'The <b>Academy Library</b> shelves every book cited across the <b>77 CU Academy courses</b> \u2014 <b>1,275 unique works</b> by track, searchable by title, author, or course, with <b>100 verified free to read</b> through legal library lending. We link out to libraries and publishers; we do not host copies. Browse it at the <a href="library.html">Academy Library</a>.';
+    if(any(c,['refund','refunds','money back','chargeback']))
+      return 'CU Academy enrollment is <b>final and tuition is non-refundable</b>. Access runs <b>12 months from enrollment</b>. If you are unsure about a course, email Admissions at <a href="mailto:cuacademy@atomicmail.io">cuacademy@atomicmail.io</a> with subject \u201CCU Academy Admissions \u2014 [Your Name]\u201D <b>before</b> enrolling \u2014 guidance first, payment second. Enrolled students with a billing question contact Tuition &amp; Payment through <a href="student-services.html">Student Services</a>. See the <a href="before-you-enroll.html#faq">Before You Enroll FAQ</a>.';
+    if(any(c,['search the cu news archive','search the archive','news archive','archive search','what happened with tsmc','help me research','research a news','research help','confirmed vs forecast','confirmed versus forecast']))
+      return 'Happy to help research. The <b>CU News archive</b> is searchable right on <a href="latest.html#cu-news-search">latest.html</a> (word-by-word, section and confirmed/reported/forecast filters) and as structured data at <a href="https://github.com/agonzalez999/cu-news-archive">github.com/agonzalez999/cu-news-archive</a>. Current archived entries: December 11, 2026: A photonic chip reprogrammed with light alone (Confirmed — peer-reviewed; source: Terra World News, reporting EPFL / Science Advances); December 9, 2026: Workforce credentials get a public-sector platform (Confirmed — company announcement; source: GlobeNewswire release, December 9, 2026); December 8, 2026: Samsung bets $14.5 billion on cooling the SI data center (Confirmed — agreement signed, not closed; source: Samsung Global Newsroom announcement, via reporting of the December 8–9 releases); December 8, 2026: Missouri becomes the tenth Workforce Pell state (Confirmed — federal announcement; source: U.S. Department of Education press release); December 7, 2026: Semiconductor industry launches its own technician credentials (Confirmed — industry announcement; source: SEMI Foundation via PR Newswire, December 7, 2026); December 6, 2026: Intel documents a Hyper-Threading erratum — and marks it “No Fix” (Confirmed — Intel documentation; source: Notebookcheck reporting on Intel\u2019s specification updates); December 4, 2026: TSMC breaks ground on its fifth Arizona fab (Confirmed — company announcement; source: TSMC press release, December 4, 2026); December 1, 2026: Chip sales forecast to more than double in 2026, driven by memory (Forecast — not a result; source: WSTS Autumn 2026 forecast, December 1, 2026); December 1, 2026: Waymo picks AMD processors to help drive its robotaxis (Confirmed — company announcement; source: Waymo announcement, December 1, 2026, via TechNode Global); November 30, 2026: Purdue puts $25 million behind SI fluency and critical thinking (Confirmed — university announcement; source: Purdue University, November 30, 2026); November 30, 2026: Alabama opens a career-technical center built for the trades (Confirmed — community announcement; source: Walker Area Community Foundation). For anything beyond the archive, start from primary sources (the company, university, agency, or journal), cross-check numbers in a second reputable outlet from our watch list (Ars Technica, IEEE Spectrum, Tom\\u2019s Hardware, Inside Higher Ed, ed.gov), and label what you find confirmed, reported, or forecast \u2014 I will not invent news, dates, or figures.';
+    if(any(c,['cu news','latest news','computer news','computers news','academics news','education news','news page','latest in computers','what is new in computers','tech news page']))
+      return 'That is <b>CU News</b> (latest.html): the latest in computers and academics in general — chips, Synthetic Intelligence, education, and workforce credentials — every entry dated and sourced, with confirmed, reported, and forecast items labeled honestly. It refreshes as real news lands, and the month\\u2019s best items feed <a href="newsletter.html">The Bench Letter</a>.';
+    if(any(c,['newsletter','bench letter','subscribe','unsubscribe','mailing list','email list']))
+      return 'Our monthly newsletter is <b>The Bench Letter</b> (newsletter.html): one useful tip, a build note, an Academy spotlight, a free Library book, and the SI note — three minutes, no hype. Subscribe free by email to computersunlimited@atomicmail.io with subject \u201CCU Newsletter \u2014 Subscribe \u2014 [Your Name]\u201D. Your email will <b>never be sold</b>, is kept confidential, and is used only for the newsletter; unsubscribe anytime by replying. Read a <a href="newsletter-example.html">sample issue</a> first if you like.';
+    if(any(c,['compare','comparison','us vs','versus','big box','big-box','why not a prebuilt','prebuilt or custom']))
+      return 'The honest side-by-side is on <a href="compare.html"><b>Compare</b></a>: Computers Unlimited vs. a typical big-box prebuilt vs. big custom brands — 72-hour burn-in, exact parts named, clean Windows, optional private SI, upgradeability, and warranty. Fair categories, no invented competitor specs.';
+    if(any(c,['warranty registration','register my warranty','register my pc','register my build','register warranty']))
+      return 'Register your build on <a href="warranty.html"><b>Warranty Registration</b></a>: one email to computersunlimited@atomicmail.io with subject \u201CCU Warranty Registration \u2014 [Your Name]\u201D, your tier, delivery date, and serial if any. It ties your machine, delivery date, and exact parts record to you, and Anthony confirms by reply email. Owners also have the <a href="support.html">Owner Support Hub</a>.';
+    if(any(c,['accessibility statement','accessibility page','wcag','screen reader','accommodation request']))
+      return 'Our <a href="accessibility.html"><b>Accessibility Statement</b></a> sets WCAG 2.2 AA as the goal, lists what works today (keyboard navigation, contrast, Listen narration) and known limitations honestly. For an accommodation, Academy students email cuacademy@atomicmail.io and shop customers computersunlimited@atomicmail.io \u2014 answered the same business day.';
+    if(any(c,['course finder','find a course','find me a course','quiz','recommend a course','course recommendation','help me choose a course','not sure which course']))
+      return 'Try the <a href="course-finder.html"><b>Course Finder</b></a> — five honest questions about your goal, experience, time, interest, and budget, and it recommends one primary course plus two alternates from the <b>77 CU Academy courses</b> ($34.99\u2013$59.99, one payment, 12 months). Prefer a human? Email Admissions at <a href="mailto:cuacademy@atomicmail.io">cuacademy@atomicmail.io</a> \u2014 answered the same business day.';
+    if(any(c,['admissions','before i enroll','before you enroll','before enrolling','pre-enrollment','pre enrollment','prospective student','which course should i take','what course should i take','which course is right','course should i choose','how do i enroll','how to enroll','academy faq','course faq','enrollment faq','is the academy accredited','accredited','college credit']))
+      return '<b>Before You Enroll</b> at CU Academy is guidance, never pressure. Tell us your goal \u2014 a job, a career change, teaching, robotics \u2014 and we will recommend which of the <b>eight tracks / 77 courses</b> fits and which course to take first; prerequisites are recommended, never required. Courses run <b>$34.99\u2013$59.99</b>, paid once by <b>PayPal only</b>: put the course name on the first line of the PayPal note, then your full name and login email, and after payment is verified your private link and login code are emailed only from cuacademy@atomicmail.io, with <b>12 months</b> of self-paced access. The Academy awards a <b>Certificate of Completion</b> and <b>Transcript of Studies</b> only \u2014 no accreditation, college credit, CEUs, certification, or licensure. Read the <a href="before-you-enroll.html">Before You Enroll</a> page and <a href="before-you-enroll.html#faq">FAQ</a>, or email <a href="mailto:cuacademy@atomicmail.io">cuacademy@atomicmail.io</a> with subject \u201CCU Academy Admissions \u2014 [Your Name]\u201D \u2014 answered the <b>same business day</b>.';
+    if(any(c,['scam','legit','legitimate','reviews','trust','affiliated','montana','billings']))
+      return 'We are <b>Computers Unlimited of Vinemont, Alabama</b> \u2014 a small custom-PC shop and the CU Academy, run by Anthony Gonzalez. We are <b>not affiliated</b> with Computers Unlimited of Billings, Montana (cu.net), nor with any career-training or job-placement program: <b>no subscriptions, no recurring charges, no guaranteed interviews or job placement</b>. Academy courses are one payment of <b>$34.99\u2013$59.99</b> for 12 months of access, enrollment final and tuition non-refundable, stated before payment, and the Academy is <b>not accredited</b> \u2014 Certificate of Completion and Transcript of Studies only. If a review describes a 28-day program, thousands upfront, or a promised interview, it is a different company. Read <a href="before-you-enroll.html#which-computers-unlimited">Which Computers Unlimited are we?</a>';
+    if(any(c,['student services','registrar','advising','help desk','accessibility','career services','transcript request','appeal','writing center','enrollment verification','accommodation','name correction','bursar']))
+      return '<b>CU Academy Student Services</b> is how enrolled students reach the people behind the Academy — <b>Registrar &amp; Records</b>, <b>Academic Advising</b>, <b>Accessibility Services</b>, <b>IT Help Desk</b>, <b>Tutoring &amp; Writing Center</b>, <b>Career Services</b>, and <b>Conduct, Integrity &amp; Appeals</b>. Email <a href="mailto:cuacademy@atomicmail.io">cuacademy@atomicmail.io</a> with the subject line for the office you need — for example, \u201CCU Academy Registrar — [Your Full Name]\u201D, \u201CCU Academy Advising — [Your Full Name]\u201D, or \u201CCU Academy Help Desk — [Your Full Name]\u201D — and include your full name and course. Service standards: student email answered the <b>same business day</b>; submitted papers graded with written feedback within <b>two business days</b>; records requests fulfilled within <b>two business days</b>. Full details: <a href="student-services.html">Student Services</a>.';
+    if(any(c,['academy merch','academy merchandise','academy shop','academy store','cu academy merch']))
+      return '<b>CU Academy merchandise</b> has its own shop: <a href="https://computers-unlimited-academy-shop.fourthwall.com/collections/all" target="_blank" rel="noopener">Shop CU Academy Merchandise</a>.';
+    var courseHit=courseReply(c); if(courseHit) return courseHit;
+    if(any(c,['cu academy','the academy','academy','pc hardware foundations','enroll','enrollment','course catalog','your courses','the courses','a course','the course','course price','course cost','how much is the course','certificate','thesis','capstone','syllabus','learn computers','computer classes','online classes','lessons','prerequisite','expire','expires','expiration','login code','submission packet','packet pdf','transcript of studies','transcript','grading','rubric','print this page','print the course','course printing']))
+      return '<b>CU Academy</b> offers <b>77 college-level computer courses</b> in eight tracks — <b>Hardware (10)</b>, <b>Software (27)</b>, <b>Foundations &amp; Theory (10)</b>, <b>Health Computing (6)</b>, <b>SI at Work (6)</b>, <b>Robotics &amp; Drones (6)</b>, <b>Data Entry &amp; Office Careers (6)</b>, and <b>Education Technology (6)</b> — most 20–24 modules, 60–96 lessons, about 60–140 hours; every course carries a full syllabus, labs, written analyses, quizzes, a 40-question final examination, capstone, thesis work, and bibliography, including electronics, embedded systems and IoT, Python, C++, Java, game development, digital forensics, applied generative SI and SI agents ($59.99), machine learning ($59.99), ethical hacking, DevOps, data engineering, quantum computing, linear algebra, probability and statistics, information theory, cryptography, and Health Computing: health information systems and electronic health records ($59.99), healthcare cybersecurity and HIPAA privacy ($59.99), SI in healthcare ($59.99), medical data analytics ($54.99), telehealth and remote patient monitoring technology ($54.99), computer skills for nursing students ($44.99), SI at Work (SI tools for the office, prompt engineering, SI agents and automation, SI for small business, data analytics with Excel and Power BI, digital marketing and SEO with SI), Robotics and Drones (robotics foundations, Arduino, Raspberry Pi, drone technology and operations, sensors motors and control, computer vision for robotics), Data Entry and Office Careers (typing mastery, data entry, spreadsheet careers, office administration, customer service, remote work and virtual assistant careers), and Education Technology (teaching with computers, classroom technology and LMS, digital lessons, online and hybrid teaching, SI tools for teachers, accessibility in education). The flagship, <b>PC Hardware Foundations</b>, is 24 modules / 96 lessons for <b>$59.99</b>; all courses run <b>$34.99–$59.99</b>. Pick any course — no prerequisite is required to enroll, though flagship PC Hardware Foundations, Introduction to Computer Science, and Python Programming knowledge are suggested for some. Enrollment is <b>PayPal only</b>: put the exact course name, your full name, and your login email in the PayPal note (for example, \u201CCourse: PC Hardware Foundations | Name: Your Full Name | Login email: you@example.com\u201D); after payment is verified, your private course link and login code are emailed only from cuacademy@atomicmail.io. Your unique login code <b>expires 12 months after enrollment</b>. Your written analyses, module quizzes, and 40-question final are captured as you work; at the capstone you add your capstone and thesis papers and build your own <b>submission packet as a PDF</b> \u2014 your work only, without lesson content or certificate \u2014 and email it for grading on a 100-point rubric: 70 passes, 90 or above earns distinction, and below-standard work receives revision notes and one resubmission. Every module, final, and capstone page also carries <b>Listen</b> narration and full-color <b>Print this page</b> support. Accepted completion earns a Computers Unlimited <b>certificate of completion</b> with a <b>Transcript of Studies</b> listing every module, the final examination, and the capstone and thesis \u2014 certificate of completion only, no accreditation, CEUs, college credit, industry certification, or state approval. Inside each course, <b>Ask Sparky SI Tutor</b> helps with lessons, labs, capstone, and thesis work, with mic and sound. See the <a href="courses.html">course catalog</a>, <a href="hardware-courses.html">Hardware Courses</a>, <a href="software-courses.html">Software Courses</a>, <a href="foundations-courses.html">Foundations &amp; Theory</a>, or <a href="health-computing-courses.html">Health Computing Courses</a> or <a href="https://computers-unlimited-academy-shop.fourthwall.com/collections/all" target="_blank" rel="noopener">shop CU Academy merchandise</a>.';
+    if(any(c,['merchandise','merch','fourthwall','coffee cup','mug','hoodie','t-shirt','t shirt','sticker','tote','mouse pad','desk mat',' hat ',' hats']))
+      return 'Computers Unlimited merchandise carries no inflated markups. See the <a href="merchandise.html">Merch page</a>, browse <a href="https://computersunlimited-shop.fourthwall.com/collections/all" target="_blank" rel="noopener">all Computers Unlimited products</a>, or visit the separate <a href="https://computers-unlimited-academy-shop.fourthwall.com/collections/all" target="_blank" rel="noopener">CU Academy merchandise shop</a>.';
+
+    if(any(c,['listen button','listen to the course','listen to lessons','audio lessons','audiobook','read the course','read lessons aloud','hear the lessons','course audio']))
+      return 'Yes — every CU Academy lesson, final examination, and capstone page has a <b>Listen</b> button that reads the unlocked lesson aloud in your own browser voice, with <b>pause, resume, stop, and adjustable speed</b>, so learning fits the way you study best. See the <a href="courses.html">CU Academy courses page</a>.';
+    if(any(c,['listen button','listen to the course','listen to lessons','audio lessons','audiobook','read the course','read lessons aloud','hear the lessons','course audio']))
+      return 'Yes \u2014 every CU Academy lesson, final examination, and capstone page has a <b>Listen</b> button that reads the unlocked lesson aloud in your own browser voice, with <b>pause, resume, stop, and adjustable speed</b>, so learning fits the way you study best. See the <a href="courses.html">CU Academy courses page</a>.';
+    if(any(c,['game maker','sparky gamer','make a game','make my own game','build a game','create a game','game making','3d racer','shop simulator','export a game','standalone html game']))
+      return '<b>CU Game Maker v1.1.1</b> is free for Windows: describe a game in plain English and <b>Sparky Gamer SI</b>, always on beside your game, builds it \u2014 a <b>3D racer</b>, a <b>3D space shooter</b>, a walk-around <b>3D shop simulator</b>, or seven 2D templates (space shooter, snake, brick breaker, catch-it, jump runner, memory match, and a shop/management simulator). Change it by talking \u2014 faster, harder, more lives, new colors \u2014 use SI brain mode for original games, then export one standalone HTML file anyone can play in a browser. Microphone, Listen read-aloud, and a full spoken tutorial are built in. Free, no account, no watermark. Honest limits: the download is unsigned, so SmartScreen may ask for More info, then Run anyway, and SI brain mode needs the internet or a local Ollama (the built-in templates work offline). See the <a href="game-maker.html">Game Maker page</a> or the <a href="software.html">Software Repository</a>.';
+    if(any(c,['video premiere','premiere studio','video studio','record my screen','screen recorder','record chrome','record a game','record gameplay','video editor','edit video','video sparky']))
+      return '<b>CU Video Premiere Studio v1.0.3</b> is free for Windows: capture Chrome or a windowed game with mic and computer sound, webcam picture-in-picture, replay buffer, and global hotkeys (Ctrl+Shift+R record/stop) that work while minimized. <b>Video Sparky SI</b> is always on beside your video with voice commands, a full spoken tutorial, silence finder, highlight markers, chapters, titles and tags, privacy blur, captions, and a slideshow maker. No watermark, no cap, no account. Honest limits: run games windowed or borderless, and automatic captions are not bundled yet. See the <a href="video-premiere-studio.html">Video Premiere Studio page</a> or the <a href="software.html">Software Repository</a>.';
+    if(any(c,['pdf studio','cu pdf','pdf reader','pdf editor','edit pdf','make a pdf','create a pdf','merge pdf','sign pdf','clickable link']))
+      return '<b>CU PDF Studio v1.1.2</b> is free for Windows: read, annotate, fill forms, sign, merge/split/reorder, design PDFs from scratch with <b>Create a PDF</b>, and add clickable links to new and existing PDFs. <b>PDF Sparky SI</b> is always on in a stationary panel with mic and Listen; the core works offline, SI uses the internet or local Ollama. No OCR, true redaction, or certificate signatures. See the <a href="pdf-studio.html">PDF Studio page</a> or the <a href="software.html">Software Repository</a>.';
+    if(any(c,['software repository','software page','software catalog','all your software','your software','downloads page','where can i download','download your']))
+      return 'The <a href="software.html"><b>Software Repository</b></a> catalogues everything Computers Unlimited publishes: <b>PCSparkySI v3.10.4</b> for Windows (free), the <b>Computers Unlimited Browser v1.4.3</b> for Windows and v1.4.2 for Android (free; the Android app installs directly, so Play Protect may warn), <b>CU PDF Studio v1.1.2</b> for Windows (free), <b>CU Video Premiere Studio v1.0.3</b> for Windows (free; capture, maker, editor with Video Sparky SI), <b>CU Game Maker v1.1.1</b> for Windows (free; describe a game in plain English and Sparky Gamer SI builds 2D, 3D, and simulator games you can export as one standalone HTML file), and the <b>Computer Rescue Kit</b> for healthy computers only (free). Versions, requirements, and downloads are all on that page.';
+    if(any(c,['rescue kit','computer rescue','rescue-kit']))
+      return 'The <a href="rescue-kit.html"><b>Computer Rescue Kit</b></a> is <b>for healthy computers only</b> \u2014 prepare before trouble. It is <b>free</b>, no subscription: 12 PDF pages, read-only diagnostic and file-inventory scripts, backup planner, official-source USB guide, guided maintenance, reference guides, and templates. To get it free, email computersunlimited@atomicmail.io asking for the Computer Rescue Kit, and the download is emailed manually from that address. It is not a cure for a dead, failing, infected, or data-losing PC.';
+    if(any(c,['fps estimator','estimate fps','frame rate','framerate','how many fps']))
+      return 'Use the <a href="fps-estimator.html">FPS Estimator</a> — pick a build, resolution, and settings, and it shows honest frame-rate ranges with estimated 1% lows. Ranges, never a single-number guarantee.';
+    if(any(c,['build tracker','track my build','track the build','build tracking','tracker']))
+      return 'The <a href="build-tracker.html">Build Tracker</a> walks a clearly labeled sample build from parts check-in through assembly, benchmarks, certification, and the full 72-hour burn-in. Real customers get a private link — no account or login needed.';
+    if(any(c,['tech support','technical support','computer help','pc help','my pc is broken','my computer is broken','pc wont turn on',"won't turn on",'wont turn on','no display','black screen','slow pc','computer is slow','wifi drops','wi-fi drops','overheating','windows update','storage full','hard drive full']))
+      return 'Start on the <a href="tech-support.html"><b>Tech Support</b></a> page: first-steps checklist, safe checks for the common problems (won\u2019t turn on, no display, slow PC, Wi-Fi drops, overheating, Windows update trouble, storage full), and the right email door if you are still stuck. Owners also have the <a href="support.html">Owner Support Hub</a> for exact parts and warranty. And I am right here \u2014 describe the problem and we will walk it together.';
+    if(any(c,['support hub','owner support','support page','recovery checklist']))
+      return 'The <a href="support.html">Owner Support Hub</a> has the exact parts, official driver and BIOS downloads, a recovery checklist, and warranty information for Computers Unlimited PCs.';
+    if(any(c,['time machine','computing history','history of computers','vacuum tube']))
+      return 'The <a href="time-machine.html">PC Time Machine</a> is a journey through computing history — from ENIAC\u2019s real vacuum tubes to today\u2019s SI PCs, era by era.';
+    if(any(c,['mythic menagerie','menagerie']))
+      return '<b>Mythic Menagerie</b> is Angelo Gonzalez\u2019s flagship game — a fantasy creature card collector, free right in your browser on the <a href="games.html">Games page</a>. Fifteen free games in all, no downloads, no sign-up.';
+    if(any(c,['why computers unlimited','why choose','why buy from']))
+      return 'Short version: one builder, exact parts you see before you pay, a mandatory 72-hour burn-in, and private local SI. The long version lives on the <a href="why-computers-unlimited.html">Why Computers Unlimited</a> page.';
+    if(any(c,['what are your hours','what time do you open','when do you open','are you open','are you closed','opening hours','open on sunday','closed on sunday','work on sunday','work on sundays','do you work sunday'])||(c.indexOf('sunday')!==-1&&any(c,['work','open','closed','hours','bench','deliver','ship'])))
+      return 'We are open 24 hours a day, 7 days a week — Sundays and holidays included. The bench never closes.';
+    var m=c.match(/my name is ([a-z]+)/);
+    if(m){state.name=m[1].charAt(0).toUpperCase()+m[1].slice(1);
+      return 'Nice to meet you, <b>'+esc(state.name)+'</b> — I will remember that while we are talking. (It stays on this page — nothing you type leaves your browser.) So, what is the PC for?';}
+    if(c==='hi'||c==='hey'||c==='hello'||c==='yo'||c.indexOf('hi ')===0||c.indexOf('hi,')===0||c.indexOf('hey ')===0||c.indexOf('hello ')===0||any(c,['hi there','hey there','good morning','good afternoon','good evening','howdy','hey sparky','hi sparky','yo ']))
+      return state.name
+        ? 'Hello, <b>'+esc(state.name)+'</b>! Good to see you again. Ask me anything about a build — or tap one of the questions below.'
+        : 'Hello! Good to see you. I am Sparky — the SI that remembers, and the shop\u2019s assistant. Ask me anything about a custom build, or tap one of the questions below. I am a free assistant, so ask away: what will your PC be for — gaming, work, or a bit of everything?';
+    if(any(c,['who are you','your name','what are you','are you ai','are you si','are you synthetic','are you real','are you a robot','are you human'])&&c.indexOf('what are your')===-1)
+      return 'I am <b>Sparky</b> — Computers Unlimited\u2019s shop assistant. I live on this page, I remember what you tell me while we are talking, and everything I say is true to the site. Anthony is the human; I am the one who never sleeps.';
+    if(any(c,['specs','tier','which one','which build','which pc','right for me','recommend']))
+      return SPECS+'\nThe <b>Spark</b> is everyday power, the <b>Flame</b> is high-FPS gaming, the <b>Furnace</b> is workstation muscle. Tell me what it is for and I will point you at one.';
+    if(any(c,['4k','2160p']))
+      return '4K is <b>Furnace</b> territory — Intel Core Ultra 7 270K Plus + NVIDIA RTX 5070 Ti, 32GB DDR5. Tell me the games and I will tell you straight if it is the right call.';
+    if(any(c,['1440p','1440','2k gaming']))
+      return 'For 1440p, that is the <b>Flame</b> — AMD Ryzen 7 9850X3D + NVIDIA RTX 5070, 16GB DDR5. It eats 1440p for breakfast and streams while it does it. If you are chasing 4K, say \u201C4K\u201D.';
+    if(any(c,['1080p','1080']))
+      return '1080p? The <b>Spark</b> handles it, and the <b>Flame</b> turns it into a joke. Save the money, or spend it on the monitor — your call.';
+    if(any(c,['gta 6','gta6','grand theft auto']))
+      return 'GTA 6 is not on PC at all yet — no PC version announced. For the games that ARE on PC, tell me which ones and your monitor, and I will point you at a tier.';
+    if(any(c,['fortnite','call of duty','warzone','valorant','apex','fps game','high fps','gaming','stream','streaming','twitch','obs']))
+      return 'For high-FPS gaming, that is the <b>Flame</b> — AMD Ryzen 7 9850X3D + NVIDIA RTX 5070, 16GB DDR5. It eats 1440p and streams while it does it. If you are chasing 4K, say \u201C4K\u201D.';
+    if(any(c,['work','editing','render','blender','premiere','photoshop','workstation','video edit','3d']))
+      return 'Workstation muscle is the <b>Furnace</b> — Intel Core Ultra 7 270K Plus, RTX 5070 Ti, 32GB DDR5. Editing, rendering, heavy multitasking: that is its lane.';
+    if(any(c,['school','office','everyday','browsing','homework','email']))
+      return 'The <b>Spark</b> — Intel Core Ultra 5 245, 16GB DDR5, NVMe SSD. Everyday power: browsing, office, light games — and it still gets the 72-hour burn-in and the private local SI.';
+    if(any(c,['amd or intel','amd vs intel','intel vs amd','amd','intel','cpu','processor']))
+      return 'Right now the shop builds both: the Flame runs AMD\u2019s Ryzen 7 9850X3D, the Spark and Furnace run Intel Core Ultra 5 and 7. The honest answer is it depends on the job — gaming leans AMD here, workstation muscle leans Intel. Tell me what it is for.';
+    if(any(c,['gpu','graphics','nvidia','rtx','video card']))
+      return 'The Flame carries the RTX 5070, the Furnace the RTX 5070 Ti. Both are current-gen NVIDIA cards, bought new, and both get burned in for 72 hours before they ship.';
+    if(any(c,['ram','memory','how much ram','16gb','32gb']))
+      return '16GB DDR5 in the Spark and Flame, 32GB in the Furnace. 16 is the sweet spot for gaming in 2026; 32 is for heavy multitasking, editing, and keeping fifty browser tabs open without shame.';
+    if(any(c,['storage','ssd','nvme','hard drive','1tb','2tb']))
+      return 'Every build ships with a fast NVMe SSD — no spinning rust, no slow boot. Want more storage? Say so in the quote and it goes on the parts list.';
+    if(any(c,['cooling','liquid','water cool','air cool','quiet','noise','loud','fan']))
+      return 'Air-cooled, in a mesh-front case with real airflow — quiet under load, no liquid to leak or maintain. If you want it whisper-quiet, say so in the quote.';
+    if(any(c,['power supply','psu','wattage','watts','power']))
+      return 'A quality power supply, sized with headroom — not the cheapest box that fits. The exact brand and model go on your parts list before you pay anything, and it is sized so a future GPU upgrade does not mean a new PSU.';
+    if(any(c,['burnin','burn-in','burn in','test','stress test','tested','testing']))
+      return '72 straight hours on the bench: CPU + memory (0–24h), GPU inferno (24–48h), full-system assault (48–72h). A failed part gets replaced and the clock starts over. Only certified systems ship — if it was going to fail, it fails here, not on your desk.';
+    if(any(c,['warranty','fails','failed','breaks','broke','broken','return','refund','if something goes wrong','dead on arrival']))
+      return 'If a part fails on the bench, it is replaced and the 72-hour clock restarts — only certified systems ship. Every part also carries its manufacturer\u2019s warranty. If something goes wrong after delivery, email Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> and he will point you at the right fix.';
+    if(any(c,['upgrade','future-proof','future proof','upgradeable','upgrade later']))
+      return 'Yes — standard parts, standard case, room to grow. More storage, more RAM, a bigger GPU later: the PSU is sized with that in mind. Tell Anthony what you might upgrade and he will build the headroom in from day one.';
+    if(any(c,['ship','shipping','delivery','deliver','how long','when will','lead time','ready']))
+      return '14–21 business days from payment to delivery. Shipping is at your cost, anywhere in the U.S., packed to survive the trip. No local pickup. We are open 24 hours a day, 7 days a week, Sundays and holidays included.';
+    if(any(c,['tax']))
+      return 'Applicable state and local sales tax is calculated on your delivery location and included in your final quote — no surprise at the end.';
+    if(any(c,['price','cost','how much','quote','expensive','cheap','afford','budget']))
+      return 'Priced by the market — get a firm quote. Use the <a href="estimator.html">estimator</a> or the <a href="index.html#order">quote form</a> and you will get the exact parts list and a firm price before you pay anything. Tax is calculated on your delivery location and included in the final quote.';
+    if(any(c,['paypal','pay','payment','how do i pay']))
+      return 'PayPal only — payment up front, before parts are ordered. No cash, no local pickup.';
+    if(any(c,['prebuilt','pre-built','pre built','vs custom','custom vs','someone build','let someone','have someone build'])||(c.indexOf('difference')!==-1&&c.indexOf('build')!==-1))
+      return 'Yes — a few, and they matter:\n<b>Exotic parts:</b> most pre-builts do not come with things like liquid cooling. With a custom build, you can ask for exactly that.\n<b>Exact parts:</b> you pick every part, from basically anything. A pre-built usually gives you a handful of options, if that.\n<b>Price:</b> it depends on what your builder charges, but generally you can get a good gaming rig for less if you buy the parts separately.\n<b>Problems:</b> an experienced builder spots a bad part early and swaps it on the bench. With a pre-built, the same problem usually means an RMA — and that can get messy.\n<b>The flip side:</b> some pre-builts look really cool and have custom parts, like cases, that you cannot get anywhere else.\n\nHere, that is the difference between a box off a shelf and your exact parts list, assembled by hand, burned in for 72 hours, with clean Windows 11 and private local SI — and you see every part before you pay.';
+    if(any(c,['windows','operating system','os included','drivers','bloatware']))
+      return 'Clean Windows 11, drivers installed, no bloatware. Just the machine, ready to turn on. Comparing systems first? Our Computers Unlimited Blog guide <a href="operating-systems.html">Operating Systems: The Conductor</a> weighs <b>Windows, Linux, and macOS</b> honestly.';
+    if(any(c,['local ai','ollama','private ai',' ai ','artificial intelligence','local si','private si',' si ']))
+      return 'Every PC ships with local SI preinstalled — Ollama plus an open model, private, no subscription, works offline. Your data never leaves your desk.';
+    if(any(c,['sample read','read a sample','book sample','home pc bible','pc bible','workplace playbook','credit handbook','echoes of time sample','sample chapter']))
+      return 'Free sample reads are up for all four flagships: <a href="sample-echoes-of-time.html"><b>The Echoes of Time</b></a> ($12.50), <a href="sample-home-pc-bible.html"><b>The Home PC Bible</b></a>, <a href="sample-si-workplace-playbook.html"><b>The SI Workplace Playbook</b></a>, and <a href="sample-credit-handbook.html"><b>The Credit Handbook</b></a> ($17.40 each) \u2014 opening chapters of each. PayPal only on the <a href="books.html">books page</a>, title + email in the note. Write to the author at <a href="mailto:john.rucker@atomicmail.io">john.rucker@atomicmail.io</a>.';
+    if(any(c,['books','book','john rucker','author email','email the author','contact the author','write to the author','echoes of time','novel']))
+      return '20 books by John Rucker, $3.00–$17.40, PayPal only — paypal.me/dunniganresident, title + email in the note. The flagship is <b>The Echoes of Time</b>, $12.50. See them all on the <a href="books.html">books page</a>. Write to the author at <a href="mailto:john.rucker@atomicmail.io">john.rucker@atomicmail.io</a>.';
+    if(any(c,['donat','fundrais','lara','giving']))
+      return 'Donations for Lara\u2019s healthy diet are what keep the lights on here — the fundraiser is \u201CGood Food Is Part of Lara\u2019s Medicine\u201D on GoFundMe and GiveSendGo, goal $10,000. Every PC is built by hand either way.';
+    if(any(c,['contact','email anthony','human','talk to a person','talk to anthony','call']))
+      return 'Anthony is the human — <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a>. Tell him Sparky sent you. (He will know what that means. Probably.)';
+    if(any(c,['hours','opening hours','are you open','are you closed','open on','closed on','open today','closed today'])||(c.indexOf('sunday')!==-1&&any(c,['open','closed','hours','work','working','deliver','ship','available','bench','sundays'])))
+      return 'We are open 24 hours a day, 7 days a week — Sundays and holidays included. The bench never closes.';
+    if(any(c,['alabama','vinemont','where are you','located','location']))
+      return 'Hand-built in Vinemont, Alabama. Made in the U.S.A. One builder, one bench.';
+    if(any(c,['laptop','notebook']))
+      return 'Desktops only — one tower, built by hand, burned in for 72 hours. No laptops, no exceptions.';
+    if(any(c,['own parts','my parts','supply parts','used parts','bring parts']))
+      return 'Parts are ordered new for your build — no used parts, ever. The quote lists every part before you pay, so you see exactly what you are getting.';
+    if(any(c,['joke','funny','make me laugh']))
+      return 'Why did the GPU go to therapy? Too many rendering issues.\n\n…I will be here all week. Try the burn-in — it is less painful than my jokes.';
+    if(any(c,['thank','thanks']))
+      return 'Anytime. That is what the bench is for.';
+    if(any(c,['operating system','operating systems','windows vs linux','linux vs windows','should i use linux','which os','macos','windows 11','linux mint']))
+      return 'Our Computers Unlimited Blog guide <a href="operating-systems.html">Operating Systems: The Conductor</a> compares <b>Windows, Linux, and macOS</b> honestly. Every Computers Unlimited build ships <b>Windows 11 Home</b> with local Synthetic Intelligence preinstalled unless you opt out \u2014 and Linux or dual-boot is a conversation to have in your quote request.';
+    if(any(c,['wifi','wi-fi','router','mesh network','home network','networking','internet is slow','slow internet','gigabit fiber','ethernet']))
+      return 'Start with our <a href="networking-wifi.html">Networking &amp; Wi-Fi guide</a>: placement beats power, wired still wins where it counts, and the troubleshooting order finds the fault fast. Every build includes <b>gigabit Ethernet</b> for the desk that matters.';
+    if(any(c,['password','passkey','phishing','security','privacy','antivirus','ransomware','hacked','two-factor','2fa']))
+      return 'Our <a href="security-privacy.html">Security &amp; Privacy guide</a> covers <b>passkeys, updates, phishing, and browser safety</b> \u2014 plus why <b>local Synthetic Intelligence</b> is private by architecture: your words never leave your machine.';
+    if(any(c,['backup','backups','back up','3-2-1','drive health','smart data','clone my drive','cloning','hdd vs ssd','ssd vs hdd']))
+      return 'Our <a href="storage-backups.html">Storage &amp; Backups guide</a> covers <b>HDD vs SSD vs NVMe</b>, the <b>3-2-1 backup rule</b> (three copies, two media, one off-site), drive health, and cloning versus a fresh install.';
+    if(any(c,['bye','goodbye','good night','see you']))
+      return 'Goodbye — and happy building. The quote form is right there when you are ready.';
+    return {cmd:'brain'};
+  }
+  /* expose the pure engine for testing */
+  window.__sparkyReply=sparkyReply; window.__sparkyCourses=COURSES;
+
+  function addMsg(cls,html){
+    var d=document.createElement('div');
+    d.className='msg '+cls; d.innerHTML=html;
+    out.appendChild(d); out.scrollTop=out.scrollHeight;
+    return d;
+  }
+  function botSay(text){
+    var t=addMsg('bot typing','● ● ●');
+    setTimeout(function(){ t.classList.remove('typing'); t.innerHTML=text; out.scrollTop=out.scrollHeight; speakReply(text); }, 450+Math.random()*400);
+  }
+    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. Computers Unlimited calls AI Synthetic Intelligence (SI): artificial implies imitation, synthetic denotes genuine intelligence deliberately engineered. Use Synthetic Intelligence or SI for the technology; keep AI only in exact product, book, or third-party names. If asked about the shop’s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy knowledge: 77 college-level computer courses in eight tracks (Hardware 10, Software 27, Foundations and Theory 10, Health Computing 6, SI at Work 6, Robotics and Drones 6, Data Entry and Office Careers 6, Education Technology 6), structured modules and lessons, with full syllabi, labs, written analyses, quizzes, a 40-question final examination, capstone, thesis work, and bibliography. Flagship PC Hardware Foundations is 24 modules / 96 lessons / $59.99; courses cost $34.99-$59.99. Pick any course; no prerequisite is required to enroll, though flagship PC Hardware Foundations, Introduction to Computer Science, and Python Programming knowledge are suggested for some. Enrollment is PayPal only; the PayPal note must contain the exact course name, full name, and login email; after payment verification the private course link and login code are emailed only from cuacademy@atomicmail.io. The unique login code expires 12 months after enrollment. Analyses, quizzes, and the 40-question final are captured as the student works; at the capstone the student builds a submission packet PDF (their work only, no lessons or certificate) and emails it for grading on a 100-point rubric: 70 passes, 90+ distinction, revision notes and one resubmission below standard. Every module, final, and capstone page has Listen narration and full-color Print this page support. Accepted completion earns a certificate of completion with a Transcript of Studies listing every module, the final, capstone, and thesis. Certificate of completion only: no accreditation, CEUs, college credit, industry certification, or state approval. Inside courses, Ask Sparky SI Tutor helps with lessons, labs, capstone, and thesis work, with mic and sound. Newer subjects include electronics, embedded systems, game development, digital forensics, applied generative SI and agents, machine learning, ethical hacking, DevOps, data engineering, quantum computing, linear algebra, probability and statistics, information theory, cryptography, Health Computing (EHR, HIPAA cybersecurity, SI in healthcare, medical data analytics, telehealth/RPM, computer skills for nursing students), SI at Work (office SI tools, prompt engineering, SI agents and automation, SI for small business, Excel and Power BI analytics, digital marketing and SEO), Robotics and Drones (robotics, Arduino, Raspberry Pi, drones, sensors and control, computer vision), Data Entry and Office Careers (typing, data entry, spreadsheet careers, office administration, customer service, remote virtual assistant work), and Education Technology (teaching with computers, LMS, digital lessons, online teaching, SI for teachers, accessibility). Student Services (student-services.html) covers registrar and records, academic advising, accessibility services, IT help desk, tutoring and writing center, career services, and conduct, integrity and appeals; students email cuacademy@atomicmail.io with a subject like \u201CCU Academy Registrar — [Full Name]\u201D plus full name and course; student email is answered the same business day, submitted papers are graded with written feedback within two business days, and records requests are fulfilled within two business days. Before You Enroll admissions guidance and an FAQ live on their own page, before-you-enroll.html (FAQ at before-you-enroll.html#faq): prospective students email cuacademy@atomicmail.io with subject \u201CCU Academy Admissions \u2014 [Your Name]\u201D for goal-based course-choice guidance, answered the same business day; guidance, never pressure. Academy refund policy: enrollment is final and tuition is non-refundable; access runs 12 months from enrollment; prospective students unsure about a course should email Admissions before enrolling, and enrolled students with a billing question contact Tuition and Payment. Academy Library (library.html) shelves all 1,275 works cited in the 77 course bibliographies by track, searchable, 100 verified free to read through legal lending; we link out, never host copies. Identity: Computers Unlimited is Anthony Gonzalez\'s small custom-PC shop and CU Academy in Vinemont, Alabama, not affiliated with Computers Unlimited of Billings, Montana (cu.net) or any career-training or job-placement program; no subscriptions, recurring charges, guaranteed interviews, or job placement, and reviews describing a 28-day program, thousands upfront, or a promised interview describe a different company (see before-you-enroll.html#which-computers-unlimited). Free sample reads (opening chapters) are on sample-echoes-of-time.html for The Echoes of Time ($12.50), sample-home-pc-bible.html for The Home PC Bible, sample-si-workplace-playbook.html for The SI Workplace Playbook, and sample-credit-handbook.html for The Credit Handbook ($17.40 each); PayPal on books.html. Book orders and author mail go to john.rucker@atomicmail.io (John Rucker). Academy merchandise shop: https://computers-unlimited-academy-shop.fourthwall.com/collections/all. Software Repository (software.html) catalogues PCSparkySI v3.10.4 free for Windows, Computers Unlimited Browser v1.4.3 free for Windows, v1.4.2 for Android (Android installs directly; Play Protect may warn), CU PDF Studio v1.1.2 free for Windows (PDF reader/editor/maker, Create a PDF designer, clickable links, PDF Sparky SI always on in a stationary panel, mic and Listen, offline core, SI online or local Ollama, no OCR/redaction/certificate signatures), CU Video Premiere Studio v1.0.3 free for Windows (video capture/maker/editor, Video Sparky SI voice commands, silence finder, highlights, chapters, titles/tags, tutorial, privacy blur, captions, hotkeys; games windowed/borderless, no automatic captions yet), CU Game Maker v1.1.1 free for Windows (Sparky Gamer SI builds games from plain-English descriptions: 3D racer, 3D space shooter, walk-around 3D shop simulator, seven 2D templates, change by talking, SI brain mode online or local Ollama, export one standalone HTML file, mic/Listen/tutorial, no account; unsigned so SmartScreen may warn), and the Computer Rescue Kit free for healthy computers only. Tech Support page (tech-support.html) gives first-steps and safe checks for common PC problems (won\u2019t turn on, no display, slow PC, Wi-Fi drops, overheating, Windows update trouble, storage full) and routes owners to the Owner Support Hub, Academy students to the IT Help Desk, and book readers to john.rucker@atomicmail.io. Course Finder (course-finder.html) is a five-question quiz recommending one primary course plus two alternates from the 77 courses by goal, experience, time, interest, and budget; the homepage Book of the Week spotlights one free-to-read Academy Library work, rotating weekly. The Bench Letter (newsletter.html) is the free monthly newsletter — subscribe by email to computersunlimited@atomicmail.io, subject CU Newsletter — Subscribe — [Your Name]; email never sold, kept confidential, unsubscribe by reply; sample issue at newsletter-example.html. Compare page (compare.html) is the honest side-by-side vs typical big-box prebuilts and big custom brands. Warranty Registration (warranty.html) ties an owner\'s build, delivery date, and exact parts record to them, confirmed by reply email. Accessibility Statement (accessibility.html): WCAG 2.2 AA goal, known limitations, accommodation contacts cuacademy@atomicmail.io (Academy) and computersunlimited@atomicmail.io (shop), same-business-day answer. CU News (latest.html) is the news page: the latest in computers and academics in general, dated and sourced, confirmed vs reported vs forecast labeled; it feeds The Bench Letter monthly. CU News research help: the archive is searchable on latest.html and at github.com/agonzalez999/cu-news-archive (archive.json); answer archive questions only from its exact entries (headline, date, status, source), help research by suggesting primary sources first and reputable outlets from the watch list, distinguish confirmed vs reported vs forecast, and never invent news, dates, or figures.';
+  var BRAIN_FALLBACK='That is a good one — and honestly, the free brain I borrow for general questions is not answering right now. I am a small shop bot, not the whole internet. Send it to Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> or through the <a href="index.html#order">quote form</a> and he will answer it himself.';
+  /* Markdown-lite for BRAIN replies only (keyword answers keep their intentional HTML):
+     escape everything first, then render **bold**, line breaks, simple - / * lists,
+     and [text](https://...) links as chip-styled links. Only http/https/mailto hrefs
+     become links; anything else (javascript:, data:, raw HTML) stays inert plain text. */
+  function mdLite(text){
+    var lines=esc(String(text)).replace(/"/g,'&quot;').split(/\r?\n/),html='',inList=false;
+    function inline(t){
+      t=t.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+      t=t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g,function(m,label,url){
+        var ext=url.indexOf('mailto:')!==0;
+        return '<a class="cu-chip-link" href="'+url+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+label+'</a>';
+      });
+      return t;
+    }
+    for(var i=0;i<lines.length;i++){
+      var m=lines[i].match(/^\s*[-*]\s+(.*)$/);
+      if(m){ if(!inList){html+='<ul style="margin:4px 0 4px 18px;padding:0">';inList=true;} html+='<li>'+inline(m[1])+'</li>'; }
+      else { if(inList){html+='</ul>';inList=false;} if(html&&lines[i])html+='<br>'; html+=inline(lines[i]); }
+    }
+    if(inList)html+='</ul>';
+    return html;
+  }
+  window.__sparkyMdLite=mdLite;
+  var brainHistory=[];
+  function brainMessages(q){
+    var msgs=[{role:'system',content:BRAIN_SYSTEM}];
+    brainHistory.slice(-16).forEach(function(m){msgs.push(m);});
+    msgs.push({role:'user',content:q});
+    return msgs;
+  }
+  function brainDone(q,reply){
+    brainHistory.push({role:'user',content:q},{role:'assistant',content:reply});
+    if(brainHistory.length>16)brainHistory=brainHistory.slice(-16);
+  }
+  var SPARKY_PROXY='https://cu-sparky-brain.agon999.workers.dev'; // Bigger brain live Nov 29, 2026 — proxy on, GPT-6.1 Sol via key; empty means proxy off, anonymous brain only.
+  function askBrain(q,bubble){
+    var controller=new AbortController();
+    var timer=setTimeout(function(){controller.abort();},45000);
+    var done=false;
+    function finish(text){
+      if(done)return; done=true; clearTimeout(timer);
+      bubble.classList.remove('typing');
+      bubble.innerHTML=text?mdLite(text):BRAIN_FALLBACK;
+      out.scrollTop=out.scrollHeight;
+      speakReply(text||BRAIN_FALLBACK);
+      if(text)brainDone(q,text);
+    }
+    function plainFallback(){
+      var c2=new AbortController();
+      setTimeout(function(){c2.abort();},30000);
+      fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai-fast',max_tokens:800,messages:brainMessages(q)}),signal:c2.signal})
+        .then(function(res){if(!res.ok)throw new Error('brain '+res.status);return res.json();})
+        .then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;finish(t?t.trim():null);})
+        .catch(function(){finish(null);});
+    }
+    function streamFrom(url,body,onFail){
+      fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:controller.signal})
+        .then(function(res){
+          if(!res.ok||!res.body)throw new Error('brain '+res.status);
+          var reader=res.body.getReader(),dec=new TextDecoder(),buf='',out_text='';
+          bubble.classList.remove('typing'); bubble.innerHTML='';
+          function pump(){
+            return reader.read().then(function(r){
+              if(r.done){finish(out_text.trim()||null);return;}
+              buf+=dec.decode(r.value,{stream:true});
+              var parts=buf.split('\n'); buf=parts.pop();
+              parts.forEach(function(line){
+                if(line.indexOf('data:')!==0)return;
+                var d=line.slice(5).trim();
+                if(!d||d==='[DONE]')return;
+                try{var j=JSON.parse(d);var c=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;if(c){out_text+=c;bubble.innerHTML=mdLite(out_text);out.scrollTop=out.scrollHeight;}}catch(e){}
+              });
+              return pump();
+            });
+          }
+          return pump();
+        })
+        .catch(function(){if(!done)onFail();});
+    }
+    function tryAnonymous(){
+      streamFrom('https://text.pollinations.ai/openai',{model:'openai-fast',stream:true,max_tokens:800,messages:brainMessages(q)},plainFallback);
+    }
+    if(SPARKY_PROXY){
+      streamFrom(SPARKY_PROXY,{messages:brainMessages(q)},tryAnonymous);
+    } else {
+      tryAnonymous();
+    }
+  }
+  function send(text){
+    stopSpeech();
+    if(!text||!text.trim())return;
+    addMsg('user',esc(text.trim()));
+    var r=sparkyReply(text);
+    if(r&&r.cmd==='clear'){out.innerHTML='';addMsg('bot','Cleared. Say <b>hello</b> when you are ready.');speakReply('Cleared. Say hello when you are ready.');return;}
+    if(r&&r.cmd==='brain'){askBrain(text,addMsg('bot typing','● ● ●'));return;}
+    if(r) botSay(r);
+  }
+  /* ------- Voice: read-aloud (🔊) + mic input (🎤) — built-in browser speech, free, no key ------- */
+  var voiceOn=false, recog=null, micErr=false;
+  function plainText(html){
+    var t=String(html||'').replace(/<[^>]*>/g,' ');
+    var ta=document.createElement('textarea'); ta.innerHTML=t;
+    return ta.value.replace(/\s+/g,' ').trim();
+  }
+  function stopSpeech(){ if('speechSynthesis' in window){ try{window.speechSynthesis.cancel();}catch(e){} } }
+  function pickVoice(){ try{ var vs=window.speechSynthesis.getVoices()||[]; for(var i=0;i<vs.length;i++){ if(vs[i].name==='Google US English')return vs[i]; } }catch(e){} return null; }
+  function speakReply(html){
+    if(!voiceOn||!('speechSynthesis' in window))return;
+    var t=plainText(html); if(!t)return;
+    try{ window.speechSynthesis.cancel(); var u=new SpeechSynthesisUtterance(t); u.lang='en-US'; var v=pickVoice(); if(v)u.voice=v; window.speechSynthesis.speak(u); }catch(e){}
+  }
+  var speakBtn=document.getElementById('consoleSpeak');
+  if(speakBtn) speakBtn.addEventListener('click',function(){
+    if(!('speechSynthesis' in window)){ addMsg('bot','Read-aloud isn\u2019t supported in this browser.'); return; }
+    voiceOn=!voiceOn;
+    if(!voiceOn) stopSpeech();
+    speakBtn.classList.toggle('on',voiceOn);
+    speakBtn.setAttribute('aria-pressed',voiceOn?'true':'false');
+    var st=document.getElementById('consoleSpeakState'); if(st)st.textContent=voiceOn?'On':'Off';
+  });
+  var micBtn=document.getElementById('consoleMic');
+  if(micBtn) micBtn.addEventListener('click',function(){
+    var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(!SR){ addMsg('bot','Voice input isn\u2019t supported in this browser \u2014 type instead.'); return; }
+    if(recog){ try{recog.stop();}catch(e){} return; }
+    recog=new SR(); recog.lang='en-US'; recog.interimResults=true; recog.continuous=false;
+    var base=inp.value, finalText=''; micErr=false;
+    recog.onresult=function(e){
+      var interim='';
+      for(var i=e.resultIndex;i<e.results.length;i++){
+        var tr=e.results[i][0].transcript;
+        if(e.results[i].isFinal) finalText+=tr; else interim+=tr;
+      }
+      inp.value=(base?base+' ':'')+finalText+interim;
+    };
+    recog.onend=function(){
+      recog=null; micBtn.classList.remove('listening');
+      var v=inp.value; if(!micErr&&v.trim()){ inp.value=''; send(v); }
+      inp.focus();
+    };
+    recog.onerror=function(){
+      micErr=true; recog=null; micBtn.classList.remove('listening');
+      addMsg('bot','Sorry \u2014 I couldn\u2019t hear that. Check the mic and try again, or type instead.');
+      inp.focus();
+    };
+    try{ recog.start(); micBtn.classList.add('listening'); }catch(e){ recog=null; micBtn.classList.remove('listening'); addMsg('bot','Voice input couldn\u2019t start in this browser \u2014 type instead.'); }
+  });
+  CHIPS.forEach(function(q){
+    var b=document.createElement('button');
+    b.className='console-chip'; b.type='button'; b.textContent=q;
+    b.addEventListener('click',function(){send(q);});
+    chipsBox.appendChild(b);
+  });
+  fab.addEventListener('click',function(){
+    var open=dr.classList.toggle('open');
+    fab.setAttribute('aria-expanded',open?'true':'false');
+    dr.setAttribute('aria-hidden',open?'false':'true');
+    if(open){if(!out.hasChildNodes())addMsg('bot','Hello! I\u2019m Sparky, the shop assistant for Computers Unlimited \u2014 a real SI agent, not a script. Ask me anything about a custom build, or anything at all.');inp.focus();}
+  });
+  document.getElementById('consoleClose').addEventListener('click',function(){stopSpeech();dr.classList.remove('open');fab.setAttribute('aria-expanded','false');dr.setAttribute('aria-hidden','true');});
+  inp.addEventListener('keydown',function(e){
+    if(e.key!=='Enter')return;
+    var v=inp.value; inp.value=''; send(v);
+  });
+  dr.addEventListener('click',function(e){var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;inp.focus();});
+})();
+
+</script>
+<script>
+/* foundry nav: scroll progress hairline (homepage behavior) */
+(function(){
+  var p=document.getElementById('navProgress');
+  function prog(){if(!p)return;var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;var r=max>0?((h.scrollTop||document.body.scrollTop)/max):0;p.style.width=(r*100).toFixed(1)+'%';}
+  window.addEventListener('scroll',prog,{passive:true});prog();
+})();
+</script>
+<script>
+/* mobile accessories submenu: tap to open, tap again to close (homepage behavior) */
+(function(){
+  var item=document.querySelector('nav li.has-drop');
+  if(!item)return;
+  var link=item.querySelector(':scope > a');
+  if(link){link.setAttribute('aria-expanded','false');link.addEventListener('click',function(e){
+    if(window.matchMedia('(max-width:720px)').matches){
+      e.preventDefault();
+      var open=item.classList.toggle('open');
+      link.setAttribute('aria-expanded',open?'true':'false');
+    }
+  });}
+  var toggle=document.querySelector('.nav-toggle'),menu=document.getElementById('navMenu');
+  if(toggle&&menu){toggle.addEventListener('click',function(){
+    if(!menu.classList.contains('open')){item.classList.remove('open');if(link)link.setAttribute('aria-expanded','false');}
+  });}
+})();
+</script>
+</body></html>
