@@ -139,3 +139,16 @@ photos are reused with the same credit; new pool-only photos:
 - `news-art/news-unesco-dpi.jpg` — [File:Student on computer.jpg](https://commons.wikimedia.org/wiki/File:Student_on_computer.jpg) — woodleywonderworks, CC BY 2.0 — site file 640×400
 - `news-art/news-ed-ai.jpg` — [File:Department of Education Lyndon Baines Johnson building entrance Washington DC 2025-02-04 12-12-38.jpg](https://commons.wikimedia.org/wiki/File:Department_of_Education_Lyndon_Baines_Johnson_building_entrance_Washington_DC_2025-02-04_12-12-38.jpg) — G. Edward Johnson, CC BY 4.0 — site file 640×400
 - `news-art/news-congress-omb.jpg` — [File:Capitol Building Full View.jpg](https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg) — Noclip, Public domain — site file 640×400
+
+## December 16, 2026 daily update entries (stories dated December 15-16, 2026)
+- `news-art/news-nvidia-china.jpg` — [File:NVIDIA GeForce 7300 LE.JPG](https://commons.wikimedia.org/wiki/File:NVIDIA_GeForce_7300_LE.JPG) — Joydeep, CC BY-SA 3.0 — site file 640×400
+- `news-art/news-anthropic-sydney.jpg` — [File:Server Room (22397102849).jpg](https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg) — Carl Lender, CC BY 2.0 — site file 640×400
+- `news-art/news-whatsapp-agents.jpg` — [File:Black smartphone in hand (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg) — Dennis Cortes, CC0 — site file 640×400
+- `news-art/news-roblox-ads.jpg` — [File:Hands holding video game controller (50811892858).jpg](https://commons.wikimedia.org/wiki/File:Hands_holding_video_game_controller_(50811892858).jpg) — Vu Hoang, CC BY 2.0 — site file 640×400
+- `news-art/news-nemotron.jpg` — [File:Code on computer monitor (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg) — Markus Spiske, CC0 — site file 640×400
+- `news-art/news-citrix-agent.jpg` — [File:CSS code on a screen (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:CSS_code_on_a_screen_(Unsplash).jpg) — Sai Kiran Anagani, CC0 — site file 640×400
+- `news-art/news-oecd-skills.jpg` — [File:Study Areas on 3rd Floor at the HCC.jpg](https://commons.wikimedia.org/wiki/File:Study_Areas_on_3rd_Floor_at_the_HCC.jpg) — D00264450, CC BY-SA 4.0 — site file 640×400
+- `news-art/news-uk-foundation.jpg` — [File:UK-2014-Oxford-Pembroke College 04.jpg](https://commons.wikimedia.org/wiki/File:UK-2014-Oxford-Pembroke_College_04.jpg) — Godot13, CC BY-SA 4.0 — site file 640×400
+- `news-art/news-uk-international.jpg` — [File:AUN Students in Graduation Gowns.jpg](https://commons.wikimedia.org/wiki/File:AUN_Students_in_Graduation_Gowns.jpg) — Thepresido, CC BY-SA 4.0 — site file 640×400
+- `news-art/news-bangladesh-nextgen.jpg` — [File:Ehsanul Haque Milan and Liu Haixing at Shamsul Haque Khan School smart classroom donation ceremony in Dhaka, 2026-11-05.jpg](https://commons.wikimedia.org/wiki/File:Ehsanul_Haque_Milan_and_Liu_Haixing_at_Shamsul_Haque_Khan_School_smart_classroom_donation_ceremony_in_Dhaka,_2026-11-05.jpg) — Press Information Department, Public domain — site file 640×400
+- `news-art/news-alabama-programs.jpg` — [File:Training Teacher & Students.jpg](https://commons.wikimedia.org/wiki/File:Training_Teacher_%26_Students.jpg) — Dr. Balkrishna Hari Mali, CC BY-SA 4.0 — site file 640×400

@@ -118,7 +118,7 @@ with direct link to story site"
 
 - **Compact card format:** each entry displays ONLY real photo + headline + credit
   line (under the photo) + small date/section/status line + source name + a
-  **Read more** button linking DIRECTLY to the story site (exact source URL,
+  summary on the card, then a **Read the full story** button linking DIRECTLY to the story site (exact source URL,
   `target="_blank"`). The 2–3 sentence summary is no longer displayed on the page;
   it is still written for every entry and kept in `archive.json` + `data-search`
   so page search and Ask Sparky research keep working. Never skip writing it.
