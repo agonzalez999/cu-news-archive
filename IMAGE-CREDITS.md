@@ -152,3 +152,15 @@ photos are reused with the same credit; new pool-only photos:
 - `news-art/news-uk-international.jpg` — [File:AUN Students in Graduation Gowns.jpg](https://commons.wikimedia.org/wiki/File:AUN_Students_in_Graduation_Gowns.jpg) — Thepresido, CC BY-SA 4.0 — site file 640×400
 - `news-art/news-bangladesh-nextgen.jpg` — [File:Ehsanul Haque Milan and Liu Haixing at Shamsul Haque Khan School smart classroom donation ceremony in Dhaka, 2026-11-05.jpg](https://commons.wikimedia.org/wiki/File:Ehsanul_Haque_Milan_and_Liu_Haixing_at_Shamsul_Haque_Khan_School_smart_classroom_donation_ceremony_in_Dhaka,_2026-11-05.jpg) — Press Information Department, Public domain — site file 640×400
 - `news-art/news-alabama-programs.jpg` — [File:Training Teacher & Students.jpg](https://commons.wikimedia.org/wiki/File:Training_Teacher_%26_Students.jpg) — Dr. Balkrishna Hari Mali, CC BY-SA 4.0 — site file 640×400
+
+## December 17, 2026 edition (December 16 stories) — reused licensed photographs
+- news-gemini-titanium.jpg — copy of news-gemini-agent.jpg; SimonWaldherr, CC BY-SA 4.0, Wikimedia Commons (Google Pixel file page in build.py ART).
+- news-apple-micron.jpg — copy of news-forecast.jpg; Sebastiaan Broekhoven / ITEagle Europe, CC BY-SA 4.0, Wikimedia Commons.
+- news-cloudflare-bots.jpg — copy of news-cloudflare.jpg; Carl Lender, CC BY 2.0, Wikimedia Commons.
+- news-stmicro-lasers.jpg — copy of news-photonic-chip.jpg; Idaho National Laboratory, CC BY 2.0, Wikimedia Commons.
+- news-xbox-rust.jpg — copy of pool-computers-gaming.jpg; PantheraLeo1359531, CC BY 4.0, Wikimedia Commons.
+- news-unesco-afghanistan.jpg — copy of news-unesco-dpi.jpg; woodleywonderworks, CC BY 2.0, Wikimedia Commons.
+- news-erasmus-switzerland.jpg — copy of pool-academics-wakayama.jpg; Dminor, Public domain, Wikimedia Commons.
+- news-workforce-pell-hearing.jpg — copy of news-pell.jpg; Patrick Needham, CC BY-SA 4.0, Wikimedia Commons.
+- news-idaho-roadmap.jpg — copy of news-credentials.jpg; U.S. Department of Education, CC BY 2.0, Wikimedia Commons.
+- news-ny-excelsior.jpg — copy of pool-academics-library.jpg; JohnDziak, CC0, Wikimedia Commons.
