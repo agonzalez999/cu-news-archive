@@ -164,3 +164,10 @@ photos are reused with the same credit; new pool-only photos:
 - news-workforce-pell-hearing.jpg — copy of news-pell.jpg; Patrick Needham, CC BY-SA 4.0, Wikimedia Commons.
 - news-idaho-roadmap.jpg — copy of news-credentials.jpg; U.S. Department of Education, CC BY 2.0, Wikimedia Commons.
 - news-ny-excelsior.jpg — copy of pool-academics-library.jpg; JohnDziak, CC0, Wikimedia Commons.
+
+## December 18, 2026 edition (December 16-17 stories)
+- `news-art/news-micron-record.jpg` — [File:Micron MTC40F204681RC48BA1R 20240407 076.jpg](https://commons.wikimedia.org/wiki/File:Micron_MTC40F204681RC48BA1R_20240407_076.jpg) — PantheraLeo1359531, CC BY 4.0 — site file 640×400
+- `news-art/news-gta6-circana.jpg` — [File:Nintendo-Switch-Pro-Controller-FL.jpg](https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg) — Evan-Amos, Public domain — site file 640×400
+- `news-art/news-states-sue-si.jpg` — [File:CourthousePostOfficeTampa01.jpg](https://commons.wikimedia.org/wiki/File:CourthousePostOfficeTampa01.jpg) — Ebyabe, CC BY 2.5 — site file 640×400
+- `news-art/news-doe-mining.jpg` — [File:Open pit mine.jpg](https://commons.wikimedia.org/wiki/File:Open_pit_mine.jpg) — Irene2005, CC BY 2.0 — site file 640×400
+- Reused licensed photographs (copies, credits as in build.py ART): news-mistral5.jpg (Markus Spiske, CC0), news-claude-conjectures.jpg (Rhoda Baer, Public domain), news-cisco-firewall.jpg (Carl Lender, CC BY 2.0), news-google-ftc-schools.jpg (woodleywonderworks, CC BY 2.0), news-the-interdisciplinary.jpg (JohnDziak, CC0), news-kenya-funding.jpg (Atmis Somalia, CC0), news-nigeria-student-venture.jpg (Dr. Balkrishna Hari Mali, CC BY-SA 4.0), news-college-transparency.jpg (D00264450, CC BY-SA 4.0) — all via Wikimedia Commons.
