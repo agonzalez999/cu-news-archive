@@ -6,6 +6,171 @@
   "note": "Dated, sourced CU News entries. Status is confirmed, reported, or forecast; never treat a forecast as a result.",
   "entries": [
     {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "Chinese cloud giants reportedly commit to over 2 million Intel Crescent Island chips",
+      "summary": "Reuters reported on December 22 that ByteDance, Alibaba, and Tencent are among Chinese customers committed to buy more than 2 million of Intel's Crescent Island Synthetic Intelligence chips, potentially worth $16 billion to $22 billion at a reported $8,000 to $11,000 per chip. Intel is pitching the part, now marketed as the GPU D-Series, as an alternative to NVIDIA's RTX Pro 5500 while NVIDIA shipments to China are suspended, and mass production is expected in the second quarter of 2027. Commitments are not firm orders, Intel has not confirmed the customers, and new U.S. export-control legislation could still change the picture.",
+      "source": "Calcalist Tech reporting Reuters, December 22, 2026",
+      "source_url": "https://www.calcalistech.com/ctechnews/article/h0ltj8pr1",
+      "status": "Reported — commitments reported by Reuters; no firm orders confirmed",
+      "status_category": "reported",
+      "image": "news-art/news-intel-crescent-dec23.jpg",
+      "image_alt": "An Intel processor wafer held up to the light",
+      "credit": "Photo: Intel in Deutschland, CC BY-SA 2.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3A4th_Generation_Intel%C2%AE_Core%E2%84%A2_Processor_Wafer_03.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "Samsung Exynos 2700 goes official on 2nm, in mass production",
+      "summary": "Samsung announced the Exynos 2700 on December 22, a second-generation 2nm flagship mobile processor with a 10-core CPU topping out at 4.24 GHz, an Xclipse 970 GPU, and LPDDR5X memory placed beside the processor in Side-by-Side packaging to improve thermals. Samsung claims up to 19% higher CPU performance, 33% faster graphics, and 33% faster Synthetic Intelligence performance than the Exynos 2600, and says the chip is already in mass production. Samsung has not named the phones that will use it, and none of the percentages has been independently verified yet.",
+      "source": "GSMArena, December 22, 2026",
+      "source_url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+      "status": "Confirmed — Samsung listing; performance figures are Samsung's own",
+      "status_category": "confirmed",
+      "image": "news-art/news-exynos-2700-dec23.jpg",
+      "image_alt": "Samsung Galaxy foldable phones on a table",
+      "credit": "Photo: Matabalt, CC0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3ASamsung_Galaxy_Z_Fold_7_and_Z_Flip_7.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "Longsys LPDIMM puts swappable LPDDR5X memory on a SO-DIMM-shaped module",
+      "summary": "Longsys launched LPDIMM on December 22, a pluggable LPDDR5/5X memory module in a SO-DIMM-compatible form factor offering 8GB to 32GB per module at 5,600 to 7,500 MT/s for laptops, mini PCs, and edge Synthetic Intelligence devices. The company claims about 60% lower operating power and about 20% higher memory performance than standard DDR5 SO-DIMM solutions in its own testing, using one or two LPDDR chips instead of eight. It is not a drop-in upgrade: LPDIMM needs customized motherboard integration, pin mapping, and BIOS support, and no adopting laptop maker or ship date was announced.",
+      "source": "PR Newswire (Longsys), December 22, 2026",
+      "source_url": "https://www.tradingview.com/news/prnewswire:68cb6f2c02aaa:0-just-one-dram-chip-is-enough-longsys-launches-its-first-lpdimm-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices/",
+      "status": "Confirmed — company announcement; figures are Longsys's own",
+      "status_category": "confirmed",
+      "image": "news-art/news-longsys-lpdimm-dec23.jpg",
+      "image_alt": "A SO-DIMM laptop memory module, front side",
+      "credit": "Photo: D-Kuru, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3ADDR_4_RAM_SO-DIMM_16GB_by_Micron-top_front_PNr%C2%B00840.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "Phison builds post-quantum cryptography into PCIe 5.0 SSD controllers",
+      "summary": "Phison announced on December 22 that its E28 and DRAM-less E37T PCIe 5.0 SSD controllers, both rated up to 14,900 MB/s, incorporate post-quantum cryptography including ML-DSA-87 signatures and ML-KEM-1024 key establishment, with the E28 also using LMS firmware signing validated through NIST's Cryptographic Algorithm Validation Program. A forthcoming PCIe 6.0 enterprise controller, the X3, is designed with the same protections plus secure boot and SPDM 1.4. Algorithm validation is not whole-drive FIPS certification, customer validation is still ongoing, and no retail drive release date was established.",
+      "source": "Guru3D reporting Phison, December 22, 2026",
+      "source_url": "https://www.guru3d.com/story/phison-adds-postquantum-security-to-e28-e37t-and-x3-ssd-controllers/",
+      "status": "Confirmed — company announcement; certifications still in progress",
+      "status_category": "confirmed",
+      "image": "news-art/news-phison-pqc-dec23.jpg",
+      "image_alt": "An M.2 NVMe solid-state drive, front side",
+      "credit": "Photo: 4300streetcar, CC BY 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3AWestern_Digital_SN850X_NVME_solid_state_drive_8TB_front_side.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "GPUScope lets one browser tab infer what is open in another through the GPU",
+      "summary": "Researchers at Ruhr University Bochum and the Max Planck Institute for Security and Privacy showed that a web page can time tiny WebGL jobs on the shared graphics processor and infer which website or video is open in another tab, naming the right one of 100 popular websites 89.0% to 94.6% of the time in five seconds of lab testing, reported December 22. The attack needs no memory bug and reads no page contents, passwords, or email — it fingerprints what is being viewed, and only from sites and videos it was trained on. Google, Mozilla, and Apple acknowledged the risk but have no immediate fix planned; the researchers propose limiting how fast pages can submit GPU work.",
+      "source": "Neowin, December 22, 2026",
+      "source_url": "https://www.neowin.net/news/gpuscope-browser-attack-lets-your-web-browser-tabs-spy-on-each-other-through-your-gpu/",
+      "status": "Confirmed — researcher findings; no vendor fix planned",
+      "status_category": "confirmed",
+      "image": "news-art/news-gpuscope-dec23.jpg",
+      "image_alt": "A GeForce RTX graphics card with three cooling fans",
+      "credit": "Photo: Jacek Halicki, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3A2023_Gigabyte_GeForce_RTX_4070_Aero_OC_12GB_%283%29.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "computers",
+      "headline": "Italy probes Microsoft Xbox cloud-gaming caps and Google Gemini usage limits",
+      "summary": "Italy's competition authority AGCM has opened investigations into Microsoft over monthly Xbox Cloud Gaming hour limits in Game Pass — 15 hours for Ultimate, 10 for Premium, and 5 for Essential since November — and into Google over whether its Gemini subscription usage-limit information is complete and clear enough to compare tiers, reported December 22. The cases are the first under an Italian Consumer Code article governing changes to digital services already sold to subscribers. Opening an investigation is not a finding: neither company has been found to have broken the law, and no timetable or penalty has been announced.",
+      "source": "The Register, December 22, 2026",
+      "source_url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "status": "Confirmed — investigations opened; no finding made",
+      "status_category": "confirmed",
+      "image": "news-art/news-italy-xbox-dec23.jpg",
+      "image_alt": "Two Xbox wireless controllers, blue and black",
+      "credit": "Photo: AlexZade, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3AXbox_Wireless_Controllers_%28Xbox_Series_X_Blue_Controller%2C_Xbox_One_X_Black_Controller%29.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "academics",
+      "headline": "Brunel and Exeter join the wave of UK university campuses in India",
+      "summary": "Brunel University of London and the University of Exeter have received letters of intent from India's University Grants Commission to establish campuses in Gurugram, in the Delhi National Capital Region, Times Higher Education reported on December 22. Brunel, partnering with Emeritus on its first international campus, plans undergraduate programmes in computer science, business, and finance plus postgraduate business administration and Synthetic Intelligence; Exeter, partnering with The Times Group, hopes to welcome its first cohort in August 2027, subject to regulatory approvals. A letter of intent allows plans to progress — neither campus is open, and fees and final approvals are still ahead.",
+      "source": "Times Higher Education, December 22, 2026",
+      "source_url": "https://www.timeshighereducation.com/news/brunel-and-exeter-join-latest-wave-india-campus-openings",
+      "status": "Confirmed — letters of intent; campuses not yet open",
+      "status_category": "confirmed",
+      "image": "news-art/news-brunel-exeter-india-dec23.jpg",
+      "image_alt": "Statue of Isambard Kingdom Brunel at Brunel University",
+      "credit": "Photo: Suntooooth, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3ABrunel_statue_at_Brunel_University_2025-04-07.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "academics",
+      "headline": "Oxbridge academics challenge compulsory retirement at 69 and 70 as 'pushed off a cliff'",
+      "summary": "A group of academics is pushing the UK Equality and Human Rights Commission to review the Employer Justified Retirement Age policies that require most senior academics at Cambridge to retire after turning 69 and at Oxford at 70, Times Higher Education reported on December 22. Campaign leader Nick Gay, a Cambridge professor of molecular and cellular biochemistry who had to retire earlier this year, calls the policy brutal and stifling to research, and the Academics Against Ageism group claims the universities have not produced enough evidence to justify it under the Equality Act. Both universities were contacted for comment; the watchdog has made no ruling.",
+      "source": "Times Higher Education, December 22, 2026",
+      "source_url": "https://www.timeshighereducation.com/news/were-being-pushed-cliff-dons-challenge-forced-retirement",
+      "status": "Reported — campaigners seek watchdog review; no ruling",
+      "status_category": "reported",
+      "image": "news-art/news-oxbridge-retirement-dec23.jpg",
+      "image_alt": "Ornate chapel ceiling at Brasenose College, University of Oxford",
+      "credit": "Photo: DeFacto, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3ABrasenose_College_Chapel%2C_University_of_Oxford%2C_ceiling.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "academics",
+      "headline": "Pakistan Senate committee demands a transparent, lawful MDCAT admissions policy",
+      "summary": "Pakistan's Senate Standing Committee on National Health Services called on December 22 for a transparent Medical and Dental College Admission Test policy that complies with the law, with laws and policies framed under the federal health minister's supervision. The minister assured members that a disputed notification would be revoked, but explained that revocation requires federal cabinet approval and the process would be started. A committee assurance is not a notified change — until a formal revocation issues, current admission instructions remain the ones students should follow.",
+      "source": "PakistanPoint, December 22, 2026",
+      "source_url": "https://www.pakistanpoint.com/en/story/2318192/senate-committee-seeks-legally-compliant-mdcat-policy.html",
+      "status": "Confirmed — committee meeting; revocation still needs cabinet approval",
+      "status_category": "confirmed",
+      "image": "news-art/news-pakistan-mdcat-dec23.jpg",
+      "image_alt": "A medical student performing an eye examination",
+      "credit": "Photo: Sushil Dawka, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3AA_medical_student_performs_eye_examination.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "academics",
+      "headline": "Seventy Singapore university students complete Bangkok internship exchange",
+      "summary": "Enigmatig announced on December 22 the launch of a Singapore–Thailand short-term internship exchange with the National University of Singapore, placing 70 NUS students from four faculties with 14 host companies in Bangkok for a two-week programme running December 7 to 22. Working in teams of up to five on live business challenges in technology, consumer brands, healthcare, education, and corporate advisory, the students presented recommendations to company leadership on December 18. The company aims to make it an annual initiative — an aim, not yet a second cohort.",
+      "source": "GlobeNewswire via Morningstar (Enigmatig), December 22, 2026",
+      "source_url": "https://www.morningstar.com/news/globe-newswire/9900461/enigmatig-bridges-singapore-and-thailand-with-inaugural-nus-internship-program",
+      "status": "Confirmed — programme announcement",
+      "status_category": "confirmed",
+      "image": "news-art/news-nus-bangkok-dec23.jpg",
+      "image_alt": "A university campus building in Singapore",
+      "credit": "Photo: Wzhkevin, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3ASingapore_University_of_Technology_and_Design_%28SUTD%29_campus.jpg"
+    },
+    {
+      "date": "2026-12-22",
+      "date_label": "December 22, 2026",
+      "section": "academics",
+      "headline": "UNESCO publishes checklist to help institutions build an open-science action plan",
+      "summary": "UNESCO published guidance on December 22 for a checklist, introduced December 15 with the MoreBrains Cooperative and support from the Universities of Bristol, Reading, and Zurich, to help institutions develop an open-science action plan. The checklist works through co-creation and consultation, reviewing the existing open-science landscape, and enabling implementation across four pillars: open scientific knowledge, open infrastructures, engagement of societal actors, and dialogue with other knowledge systems. It is guidance for institutions to adopt, not a requirement imposed on them.",
+      "source": "UNESCO, December 22, 2026",
+      "source_url": "https://www.unesco.org/en/articles/unesco-and-morebrains-cooperative-publish-resource-guide-institutions-their-open-science-action-plan",
+      "status": "Confirmed — UNESCO publication",
+      "status_category": "confirmed",
+      "image": "news-art/news-unesco-open-science-dec23.jpg",
+      "image_alt": "UNESCO headquarters in Paris",
+      "credit": "Photo: Fred Romero from Paris, France, CC BY 2.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File%3AParis_-_UNESCO_%2829775501630%29.jpg"
+    },
+    {
       "date": "2026-12-21",
       "date_label": "December 21, 2026",
       "section": "computers",
@@ -15,10 +180,10 @@
       "source_url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/",
       "status": "Confirmed — House passage; presidential signature pending",
       "status_category": "confirmed",
-      "image": "news-art/news-house-chip-controls.jpg",
-      "image_alt": "The United States Capitol building",
-      "credit": "Photo: Noclip, Public domain, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg"
+      "image": "news-art/news-house-chip-controls-dec22.jpg",
+      "image_alt": "Rainbow light diffracting across a patterned silicon wafer",
+      "credit": "Photo: DrHughManning, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg"
     },
     {
       "date": "2026-12-21",
@@ -30,10 +195,10 @@
       "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "status": "Confirmed — company announcement; benchmarks are Anthropic's own",
       "status_category": "confirmed",
-      "image": "news-art/news-claude-56.jpg",
-      "image_alt": "Programming code on a computer monitor",
-      "credit": "Photo: Markus Spiske, CC0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg"
+      "image": "news-art/news-claude-56-dec22.jpg",
+      "image_alt": "Students working at computers in a programming lab",
+      "credit": "Photo: Vmakenas, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Karvachar_Armath_Lab_at_work.jpg"
     },
     {
       "date": "2026-12-21",
@@ -45,10 +210,10 @@
       "source_url": "https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html",
       "status": "Confirmed — company announcement; partner systems in 2027",
       "status_category": "confirmed",
-      "image": "news-art/news-amd-epyc-sp8.jpg",
-      "image_alt": "Rows of server racks inside a data center",
-      "credit": "Photo: Carl Lender, CC BY 2.0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+      "image": "news-art/news-amd-epyc-sp8-dec22.jpg",
+      "image_alt": "AMD EPYC processor installed in a dual-socket server system",
+      "credit": "Photo: 极客湾Geekerwan, CC BY 3.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:AMD_Epyc_9754_in_Dual-CPU-Socket-Serversystem_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_01.png"
     },
     {
       "date": "2026-12-21",
@@ -60,10 +225,10 @@
       "source_url": "http://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "status": "Confirmed — security update released; exploitation reported as possible",
       "status_category": "confirmed",
-      "image": "news-art/news-apple-zeroday.jpg",
-      "image_alt": "Hand holding a black smartphone",
-      "credit": "Photo: Dennis Cortes, CC0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+      "image": "news-art/news-apple-zeroday-dec22.jpg",
+      "image_alt": "Several iPhone models laid out together",
+      "credit": "Photo: Ka Kit Pang, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:IPhone_models.jpg"
     },
     {
       "date": "2026-12-21",
@@ -75,10 +240,10 @@
       "source_url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
       "status": "Confirmed — company announcement",
       "status_category": "confirmed",
-      "image": "news-art/news-asylon-c130.jpg",
-      "image_alt": "White quadcopter camera drone in flight against the sky",
-      "credit": "Photo: Josh Sorenson, CC0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg"
+      "image": "news-art/news-asylon-c130-dec22.jpg",
+      "image_alt": "A U.S. Air Force C-130 Hercules transport aircraft",
+      "credit": "Photo: U.S. Air Force photo by Tech. Sgt. Howard Blair, Public domain, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg"
     },
     {
       "date": "2026-12-21",
@@ -90,10 +255,10 @@
       "source_url": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today",
       "status": "Confirmed — update released",
       "status_category": "confirmed",
-      "image": "news-art/news-stalker2-ps5.jpg",
-      "image_alt": "A video game controller on a plain background",
-      "credit": "Photo: Evan-Amos, Public domain, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg"
+      "image": "news-art/news-stalker2-ps5-dec22.jpg",
+      "image_alt": "PlayStation consoles from the original PlayStation through PlayStation 5",
+      "credit": "Photo: JDC808, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:All_PlayStations_(1-5,_PSP,_%26_Vita).jpg"
     },
     {
       "date": "2026-12-21",
@@ -105,10 +270,10 @@
       "source_url": "https://www.koreajoongangdaily.com/korea/govt-steps-up-efforts-to-ensure-school-violence-records-affect-college-admissions/13033878",
       "status": "Reported — ministry measures announced",
       "status_category": "reported",
-      "image": "news-art/news-korea-violence-records.jpg",
-      "image_alt": "Students walking on a university campus",
-      "credit": "Photo: Dminor, Public domain, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Campus_wakayama-u.jpg"
+      "image": "news-art/news-korea-violence-records-dec22.jpg",
+      "image_alt": "Seoul National University School of Law building",
+      "credit": "Photo: EllalineSeoul, CC0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Asia_Pacific_Law_Institute_in_Seoul_National_University_School_of_Law.jpg"
     },
     {
       "date": "2026-12-21",
@@ -120,10 +285,10 @@
       "source_url": "https://www.akchabar.kg/en/news/shkoli-i-vuzi-kirgizstana-priostanovyat-zanyatiya-s-22-dekabrya-pvrmhcpvmqwxepaz",
       "status": "Confirmed — government announcement",
       "status_category": "confirmed",
-      "image": "news-art/news-kyrgyzstan-flu.jpg",
-      "image_alt": "Teacher training students in a classroom",
-      "credit": "Photo: Dr. Balkrishna Hari Mali, CC BY-SA 4.0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:Training_Teacher_%26_Students.jpg"
+      "image": "news-art/news-kyrgyzstan-flu-dec22.jpg",
+      "image_alt": "Students at Kyrgyz National University in Bishkek",
+      "credit": "Photo: Adeenn, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Wikiclub_Kyrgyz_National_University_in_Bishkek_18.jpg"
     },
     {
       "date": "2026-12-21",
@@ -135,10 +300,10 @@
       "source_url": "https://demre.cl/noticias/2026-12-21-admision-2028-tendra-pruebas-matem-mas-cortas",
       "status": "Confirmed — announced changes for 2028 admission; translated from Spanish",
       "status_category": "confirmed",
-      "image": "news-art/news-chile-admission.jpg",
-      "image_alt": "University students in academic dress queueing to sit examinations",
-      "credit": "Photo: Philip Halling, CC BY-SA 2.0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:University_of_Oxford_Students_about_to_sit_exams_-_geograph.org.uk_-_8080982.jpg"
+      "image": "news-art/news-chile-admission-dec22.jpg",
+      "image_alt": "Casa Central, the main building of the Universidad de Chile in Santiago",
+      "credit": "Photo: Rjcastillo, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Casa_Central_de_la_Universidad_de_Chile_I.jpg"
     },
     {
       "date": "2026-12-21",
@@ -150,10 +315,10 @@
       "source_url": "https://chronicle.ng/2027-we-didnt-order-universities-to-close-for-seven-weeks-nuc/",
       "status": "Confirmed — official denial",
       "status_category": "confirmed",
-      "image": "news-art/news-nigeria-nuc.jpg",
-      "image_alt": "Graduates in caps and gowns at a university ceremony",
-      "credit": "Photo: Atmis Somalia, CC0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:University_of_Peace_caps_164_students_at_colourful_Mogadishu_ceremony_(52538839973).jpg"
+      "image": "news-art/news-nigeria-nuc-dec22.jpg",
+      "image_alt": "A university campus tour in Nigeria",
+      "credit": "Photo: Peniel2023, CC BY-SA 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:@wikiclimate_campus_tour_Nigeria.jpg"
     },
     {
       "date": "2026-12-21",
@@ -165,10 +330,10 @@
       "source_url": "https://www.trenholmstate.edu/carbon-monoxide-removal-systems/",
       "status": "Confirmed — college announcement",
       "status_category": "confirmed",
-      "image": "news-art/news-trenholm-lab.jpg",
-      "image_alt": "Welding students at work in a college trades shop",
-      "credit": "Photo: COD Newsroom, College of DuPage, CC BY 2.0, via Wikimedia Commons",
-      "credit_url": "https://commons.wikimedia.org/wiki/File:College_of_DuPage_Student_Tackles_Large_Welding_Project_2015_1_(17147298089).jpg"
+      "image": "news-art/news-trenholm-lab-dec22.jpg",
+      "image_alt": "A laboratory fume hood with glassware inside",
+      "credit": "Photo: Giovanna Canu, Sofia Gambaro, Francesca Cirisano, CNR-ICMATE, CC BY 4.0, via Wikimedia Commons",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Fume-hood.jpg"
     },
     {
       "date": "2026-12-20",

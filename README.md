@@ -43,6 +43,14 @@ Academy/hardware/accessories check only *proposes*.
    ("Photo: <photographer>, <license>, via Wikimedia Commons", linked to the source file
    page) renders under every image. Record every image — source URL, license, attribution —
    in `IMAGE-CREDITS.md` in this folder. Section pool photos follow the same rule; the masthead is the branding exception below.
+4c. **New photo every story, never reused (Anthony, Dec 22, 2026: "I've seen the same
+   photos before we need new ones daily").** Every new entry gets a real licensed
+   photograph that has NEVER been used before on CU News — not the same file, not a
+   copy under a new name, not the same source image re-cropped. Before publishing,
+   check each new photo against the full archive: its source file/URL must not appear
+   in build.py ART, SECTION_POOLS, or IMAGE-CREDITS.md, and its file hash must not
+   match any existing news-art/ file. If the only usable photo is one already used,
+   keep seeking (related subject, different angle) — never reuse to fill the slot.
 5. Re-run `python3 build.py`, then `python3 verify.py` and `node test_brain.js`.
    All must pass: exactly 1 distinct normalized nav, all staged files parse,
    stage == canonical, manifest MD5s verify.
