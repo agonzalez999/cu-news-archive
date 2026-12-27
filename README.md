@@ -77,6 +77,16 @@ and pick the best one or two; link back to latest.html.
 - Black text backgrounds (`section.tool>h1/h2/p` and `.panel` solid `#000`), no bright links
   (muted slate `#A9BCCB`, dim volt underline; chips/buttons toned via `cu-toned-links`,
   preserved in `build.py` — regenerating must never regress it).
+- **Breaking-news ticker — CU News page ONLY (Anthony, Dec 26, 2026).** Volt/black strip
+  under the CU News heading (`#cuBreaking`, `BREAKING_TICKER` in `build.py`, emitted into
+  `main` right after the `<h1>`). Headlines **auto-derive at runtime** from the page's own
+  `.cu-news-entry[data-date]` `h3` elements — newest date first, topping up from the prior
+  date when the newest day has fewer than 5 headlines, capped at 12 — so the daily 7 AM
+  rebuild keeps it current with **no extra step and no baked headlines**. Pause on
+  hover/focus/touch plus a pause button; `prefers-reduced-motion` shows a static wrapped
+  list. 7 AM builds must preserve the block exactly (it is in `build.py`, so regenerating
+  keeps it); never copy it to any other page, and never confuse it with the stock ticker
+  (removed from latest.html Dec 26, 2026; stock ticker lives only on the CU Home pages).
 - Graphics: permanent generated newsroom masthead (branding only) + daily-rotating
   Computers/Academics section photos + one REAL licensed photograph per entry
   (`news-art/`, Wikimedia Commons CC0/CC BY/CC BY-SA/public domain, credited on-page and in
